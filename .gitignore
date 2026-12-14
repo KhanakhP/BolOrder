@@ -10,8 +10,10 @@ __pycache__/
 eval/audio/
 invoices/
 *.db
+*.db-shm
+*.db-wal
 models/
-checkpoints.db
+checkpoints.db*
 results/bench_snapshots/
 # eval/cache is committed: LLM replies and transcripts from the measured runs,
 # so benchmark reruns cost no tokens. Delete it to measure fresh.
