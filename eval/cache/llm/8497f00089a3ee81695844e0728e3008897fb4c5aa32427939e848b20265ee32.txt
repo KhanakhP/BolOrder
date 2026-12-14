@@ -1,0 +1,1 @@
+{"sku":"SPC-HAL-50","unsure":false,"reason":"Brand not mentioned, but another item in the message is Masala Mahal garam masala, indicating the shop likely means Masala Mahal brand for haldi"}

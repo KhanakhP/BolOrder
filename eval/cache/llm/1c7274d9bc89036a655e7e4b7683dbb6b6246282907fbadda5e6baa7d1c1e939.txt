@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"Tilak kapasiya tel 15 litre","qty":2,"spoken_unit":"dabba"}],"question":null,"delivery_hint":null}

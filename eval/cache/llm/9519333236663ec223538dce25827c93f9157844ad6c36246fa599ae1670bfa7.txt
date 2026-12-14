@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"Bhujia ke 10 wale packet","qty":null,"spoken_unit":"packet"},{"mention":"Chatpata wale","qty":null,"spoken_unit":null},{"mention":"ladi","qty":5,"spoken_unit":"ladi"}],"question":null,"delivery_hint":null}

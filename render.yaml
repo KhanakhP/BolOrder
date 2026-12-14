@@ -1,0 +1,34 @@
+# Render Blueprint for the hosted lite profile (free web service).
+# Free services sleep after 15 minutes idle; the Telegram webhook wakes them, so the
+# first voice note after a pause is slow. The free disk is wiped on restart: set
+# DATABASE_URL to a Neon Postgres URL. Orders and paused chats (LangGraph checkpoints) are
+# then both kept there, so a restart or sleep does not lose either. Leave CHECKPOINT_DB unset.
+services:
+  - type: web
+    name: bolorder-bot
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PROFILE
+        value: lite
+      - key: VOICE_REPLIES          # lite speaks through Sarvam: set 1 once SARVAM_API_KEY is set
+        value: "0"
+      - key: WEBHOOK_URL
+        sync: false
+      - key: WEBHOOK_SECRET
+        generateValue: true
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_OWNER_CHAT_ID
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: SARVAM_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: LANGFUSE_PUBLIC_KEY
+        sync: false
+      - key: LANGFUSE_SECRET_KEY
+        sync: false

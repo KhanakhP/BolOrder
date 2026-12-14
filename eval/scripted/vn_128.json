@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_128",
+  "audio": "audio/vn_128.ogg",
+  "speaker": "unrecorded",
+  "language": "gu",
+  "noise": "quiet",
+  "category": "gujarati",
+  "split": "dev",
+  "retailer_id": "R-018",
+  "reference_transcript": "Nimbus Marie so gram na tran peti mokaljo",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "BIS-MAR-100",
+        "qty": 3,
+        "unit": "case"
+      }
+    ]
+  }
+}

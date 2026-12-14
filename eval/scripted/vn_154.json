@@ -1,0 +1,52 @@
+{
+  "note_id": "vn_154",
+  "audio": "audio/vn_154.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "short_stock",
+  "split": "dev",
+  "retailer_id": "R-024",
+  "reference_transcript": "Last time wala order repeat kar do",
+  "expected": {
+    "action": "clarify",
+    "clarify_reason": "short_stock",
+    "lines": [
+      {
+        "sku": "OIL-CTS-15000",
+        "qty": 1,
+        "unit": "unit"
+      },
+      {
+        "sku": "BIS-CRO-400",
+        "qty": 12,
+        "unit": "unit"
+      },
+      {
+        "sku": "SOP-ALO-125",
+        "qty": 144,
+        "unit": "unit"
+      },
+      {
+        "sku": "BIS-MAR-100",
+        "qty": 144,
+        "unit": "unit"
+      },
+      {
+        "sku": "DET-BAR-250",
+        "qty": 72,
+        "unit": "unit"
+      },
+      {
+        "sku": "STP-PHA-500",
+        "qty": 60,
+        "unit": "unit"
+      },
+      {
+        "sku": "TEA-GRN-250",
+        "qty": 24,
+        "unit": "unit"
+      }
+    ]
+  }
+}

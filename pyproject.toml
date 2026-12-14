@@ -1,0 +1,70 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bolorder"
+version = "0.1.0"
+description = "Voice-note order agent for distributors in Hindi, Gujarati and Hinglish"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+llm = [
+    "litellm>=1.40",
+    "langgraph>=0.2",
+    "langgraph-checkpoint-sqlite>=2.0",
+    "langfuse>=2.0",
+]
+retrieval = [
+    "rank-bm25>=0.2.2",
+    "rapidfuzz>=3.0",
+    "indic-transliteration>=2.3",
+    "pypdf>=4.0",
+]
+app = [
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "python-telegram-bot[webhooks]>=21.0",
+    "psycopg[binary]>=3.1",
+    "langgraph-checkpoint-postgres>=2.0",
+    "streamlit>=1.35",
+    "sqlmodel>=0.0.16",
+    "reportlab>=4.0",
+    "mcp>=1.0",
+    "groq>=0.9",
+    "sarvamai>=0.1",
+    "httpx>=0.27",
+]
+local = [
+    "onnxruntime>=1.18",
+    "indic-asr-onnx>=0.2",
+    "kokoro-onnx>=0.4",
+    "sentence-transformers>=3.0",
+]
+lite = ["bolorder[llm,retrieval,app]"]
+full = ["bolorder[llm,retrieval,app,local]"]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.5",
+]
+
+[tool.setuptools.packages.find]
+include = ["bolorder*"]
+
+[tool.setuptools.package-data]
+bolorder = ["llm/prompts/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

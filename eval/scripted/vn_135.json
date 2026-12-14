@@ -1,0 +1,27 @@
+{
+  "note_id": "vn_135",
+  "audio": "audio/vn_135.ogg",
+  "speaker": "unrecorded",
+  "language": "gu-en",
+  "noise": "quiet",
+  "category": "mixed_language",
+  "split": "dev",
+  "retailer_id": "R-022",
+  "reference_transcript": "Sir, Chatpata mixture 400 gram 1 peti ane Desi Swad mixture 200 gram 1 peti, aaje j joie",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "NMK-MIX-400",
+        "qty": 1,
+        "unit": "case"
+      },
+      {
+        "sku": "NMK-DMX-200",
+        "qty": 1,
+        "unit": "case"
+      }
+    ],
+    "delivery_hint": "today"
+  }
+}

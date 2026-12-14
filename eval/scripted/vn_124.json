@@ -1,0 +1,26 @@
+{
+  "note_id": "vn_124",
+  "audio": "audio/vn_124.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "confusable",
+  "split": "test",
+  "retailer_id": "R-024",
+  "reference_transcript": "Desi Swad bhujia 400 gram ek peti aur Chatpata bhujia 400 gram ek peti",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "NMK-DBH-400",
+        "qty": 1,
+        "unit": "case"
+      },
+      {
+        "sku": "NMK-BHJ-400",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

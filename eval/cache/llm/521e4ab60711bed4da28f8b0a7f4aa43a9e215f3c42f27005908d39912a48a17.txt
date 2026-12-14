@@ -1,0 +1,1 @@
+{"sku":"TEA-MSL-1000","unsure":false,"reason":"Mention specifies Suraj brand, red packet, and 1 kg size, which matches the Suraj Chai Masala Chai 1000g product."}

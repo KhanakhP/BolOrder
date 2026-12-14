@@ -1,0 +1,22 @@
+{
+  "note_id": "vn_147",
+  "audio": "audio/vn_147.ogg",
+  "speaker": "unrecorded",
+  "language": "en",
+  "noise": "quiet",
+  "category": "short_stock",
+  "split": "dev",
+  "retailer_id": "R-013",
+  "reference_transcript": "1 case Swarn groundnut oil 1 litre",
+  "expected": {
+    "action": "clarify",
+    "clarify_reason": "short_stock",
+    "lines": [
+      {
+        "sku": "OIL-GNT-1000",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

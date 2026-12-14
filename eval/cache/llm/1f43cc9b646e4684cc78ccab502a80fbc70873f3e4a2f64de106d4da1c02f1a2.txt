@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"Chatpata bhujia 200 gram","qty":2,"spoken_unit":"peti"},{"mention":"moong dal 200 gram","qty":1,"spoken_unit":"peti"},{"mention":"Desi Swad mathri 40 gram","qty":3,"spoken_unit":"darjan"}],"question":null,"delivery_hint":null}

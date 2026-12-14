@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_133",
+  "audio": "audio/vn_133.ogg",
+  "speaker": "unrecorded",
+  "language": "gu",
+  "noise": "quiet",
+  "category": "gujarati",
+  "split": "test",
+  "retailer_id": "R-029",
+  "reference_transcript": "ચમક લિક્વિડ ૫૦૦ એમએલ બે પેટી",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "DET-CLQ-500",
+        "qty": 2,
+        "unit": "case"
+      }
+    ]
+  }
+}

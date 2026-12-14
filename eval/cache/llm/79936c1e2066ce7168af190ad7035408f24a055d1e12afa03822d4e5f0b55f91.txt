@@ -1,0 +1,1 @@
+{"sku":"SPC-HAL-50","unsure":false,"reason":"Brand not mentioned, but another item in the message references Masala Mahal, which also produces haldi, so the 50 g haldi is taken as Masala Mahal"}

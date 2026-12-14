@@ -1,0 +1,530 @@
+{
+ "notes": 21,
+ "engines": {
+  "indicconformer": {
+   "mean_wer": 0.10721216614073757,
+   "median_stt_seconds": 0.5628798610000558,
+   "metrics": {
+    "notes": 21,
+    "action_accuracy": 0.6666666666666666,
+    "line_precision": 1.0,
+    "line_recall": 0.6875,
+    "exact_order_match": 0.6470588235294118,
+    "false_confirm_rate": 0.0,
+    "unnecessary_clarification_rate": 0.35294117647058826,
+    "median_seconds": 0.02952661100016485,
+    "answer_accuracy": null
+   },
+   "notes": [
+    {
+     "note_id": "vn_101",
+     "category": "clean_single",
+     "expected_action": "confirm",
+     "observed_action": "clarify",
+     "expected_lines": [
+      [
+       "BIS-MAR-100",
+       144
+      ]
+     ],
+     "observed_lines": [],
+     "seconds": 0.038225154999963706,
+     "llm_calls": 0,
+     "transcript": "भया तीन पेटें निम्बस मेरी सौ ग्राम वाला भेज दो",
+     "wer": 0.42857142857142855
+    },
+    {
+     "note_id": "vn_103",
+     "category": "clean_single",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "SPC-KTK-100",
+       24
+      ]
+     ],
+     "observed_lines": [
+      [
+       "SPC-KTK-100",
+       24
+      ]
+     ],
+     "seconds": 0.02952661100016485,
+     "llm_calls": 0,
+     "transcript": "रसोई राजा किचन किंग सौ ग्राम दो दर्जन",
+     "wer": 0.0
+    },
+    {
+     "note_id": "vn_104",
+     "category": "clean_single",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "STP-ATA-5000",
+       10
+      ]
+     ],
+     "observed_lines": [
+      [
+       "STP-ATA-5000",
+       10
+      ]
+     ],
+     "seconds": 0.027018304999955944,
+     "llm_calls": 0,
+     "transcript": "खेत फ्रेश आटा पाँच किलो वाला दस पैकेट",
+     "wer": 0.0
+    },
+    {
+     "note_id": "vn_106",
+     "category": "clean_single",
+     "expected_action": "confirm",
+     "observed_action": "clarify",
+     "expected_lines": [
+      [
+       "OIL-SUN-1000",
+       12
+      ]
+     ],
+     "observed_lines": [],
+     "seconds": 3.7788091879999683,
+     "llm_calls": 1,
+     "transcript": "तिलक सनफ्लावर ऑयल एक लीटर की एक पेटी",
+     "wer": 0.0
+    },
+    {
+     "note_id": "vn_107",
+     "category": "multi_item",
+     "expected_action": "confirm",
+     "observed_action": "clarify",
+     "expected_lines": [
+      [
+       "NMK-BHJ-200",
+       48
+      ],
+      [
+       "NMK-MNG-200",
+       24
+      ],
+      [
+       "NMK-MTH-40",
+       36
+      ]
+     ],
+     "observed_lines": [
+      [
+       "NMK-MNG-200",
+       24
+      ],
+      [
+       "NMK-MTH-40",
+       36
+      ]
+     ],
+     "seconds": 0.03672988899984375,
+     "llm_calls": 0,
+     "transcript": "दो पेटी चटपटा भुजिया दो सौ ग्राम एक पेटी मूँग दाल दो सौ ग्राम और तीन दर्जन देसी स्वाद मठरी चालीस ग्राम",
+     "wer": 0.0625
+    },
+    {
+     "note_id": "vn_109",
+     "category": "multi_item",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "SPC-DHN-100",
+       12
+      ],
+      [
+       "SPC-HAL-100",
+       24
+      ],
+      [
+       "SPC-MRC-100",
+       24
+      ]
+     ],
+     "observed_lines": [
+      [
+       "SPC-DHN-100",
+       12
+      ],
+      [
+       "SPC-HAL-100",
+       24
+      ],
+      [
+       "SPC-MRC-100",
+       24
+      ]
+     ],
+     "seconds": 1.229901074000054,
+     "llm_calls": 1,
+     "transcript": "मसाला महल हल्दी सौ ग्राम दो दर्जन मिर्च सौ ग्राम दो दर्जन धनिया सौ ग्राम एक दर्जन",
+     "wer": 0.0
+    },
+    {
+     "note_id": "vn_110",
+     "category": "multi_item",
+     "expected_action": "confirm",
+     "observed_action": "clarify",
+     "expected_lines": [
+      [
+       "BIS-CNT-100",
+       48
+      ],
+      [
+       "BIS-GLU-200",
+       24
+      ],
+      [
+       "BIS-JRA-200",
+       24
+      ]
+     ],
+     "observed_lines": [],
+     "seconds": 0.04005300100016029,
+     "llm_calls": 0,
+     "transcript": "निम्बस ग्लूकोज़ दो सौ ग्राम एक पेटे निम्बस कोकोनट सौ ग्राम एक पेटे और क्रिस्पो जीरा दो सौ ग्राम एक पेटे",
+     "wer": 0.2
+    },
+    {
+     "note_id": "vn_112",
+     "category": "multi_item",
+     "expected_action": "confirm",
+     "observed_action": "clarify",
+     "expected_lines": [
+      [
+       "SOP-HLD-75",
+       144
+      ],
+      [
+       "SOP-NEM-125",
+       48
+      ]
+     ],
+     "observed_lines": [],
+     "seconds": 0.02794267200010836,
+     "llm_calls": 0,
+     "transcript": "केसर ग्ो हल्दी साबुन पचहत्तर ग्राम दो पेठे और नीलम नीम एक सौ पचीस ग्राम एक पेठे",
+     "wer": 0.46153846153846156
+    },
+    {
+     "note_id": "vn_115",
+     "category": "aliases",
+     "expected_action": "confirm",
+     "observed_action": "clarify",
+     "expected_lines": [
+      [
+       "NMK-BHJ-40",
+       60
+      ]
+     ],
+     "observed_lines": [],
+     "seconds": 0.8457793659999879,
+     "llm_calls": 1,
+     "transcript": "भुजिया के दस वाले पैकेट चटपटा वाले पाँच लड़गे",
+     "wer": 0.125
+    },
+    {
+     "note_id": "vn_116",
+     "category": "aliases",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "BIS-MAR-100",
+       48
+      ]
+     ],
+     "observed_lines": [
+      [
+       "BIS-MAR-100",
+       48
+      ]
+     ],
+     "seconds": 0.03122400100005507,
+     "llm_calls": 0,
+     "transcript": "मेरी के दस रुपये वाले निम्बस चार दर्जन",
+     "wer": 0.14285714285714285
+    },
+    {
+     "note_id": "vn_117",
+     "category": "aliases",
+     "expected_action": "clarify",
+     "observed_action": "clarify",
+     "expected_lines": [],
+     "observed_lines": [],
+     "seconds": 0.7216724579998299,
+     "llm_calls": 1,
+     "transcript": "सूरज की लाल पैकेट वाली चाय पाँ किलो एक पेटी",
+     "wer": 0.25
+    },
+    {
+     "note_id": "vn_119",
+     "category": "aliases",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "OIL-GNT-15000",
+       2
+      ]
+     ],
+     "observed_lines": [
+      [
+       "OIL-GNT-15000",
+       2
+      ]
+     ],
+     "seconds": 0.0262541870001769,
+     "llm_calls": 0,
+     "transcript": "स्वर्ण का पंद्रह लीटर वाला मूँंगफली तेल दो डब्बा",
+     "wer": 0.14285714285714285
+    },
+    {
+     "note_id": "vn_120",
+     "category": "aliases",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "SPC-CMS-50",
+       24
+      ]
+     ],
+     "observed_lines": [
+      [
+       "SPC-CMS-50",
+       24
+      ]
+     ],
+     "seconds": 0.02282674200000656,
+     "llm_calls": 0,
+     "transcript": "मिसा महल का चाय मसाला छोटा वाला पचास ग्राम दो दर्जन",
+     "wer": 0.1111111111111111
+    },
+    {
+     "note_id": "vn_124",
+     "category": "confusable",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "NMK-BHJ-400",
+       12
+      ],
+      [
+       "NMK-DBH-400",
+       12
+      ]
+     ],
+     "observed_lines": [
+      [
+       "NMK-BHJ-400",
+       12
+      ],
+      [
+       "NMK-DBH-400",
+       12
+      ]
+     ],
+     "seconds": 0.03062193000005209,
+     "llm_calls": 0,
+     "transcript": "देसी स्वाद भुजिया चार सौ ग्राम एक पेटी और चटपटा भुजिया चार सौ ग्राम एक पेटी",
+     "wer": 0.0
+    },
+    {
+     "note_id": "vn_125",
+     "category": "confusable",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "SPC-RMR-200",
+       24
+      ]
+     ],
+     "observed_lines": [
+      [
+       "SPC-RMR-200",
+       24
+      ]
+     ],
+     "seconds": 0.022343725000155246,
+     "llm_calls": 0,
+     "transcript": "रसोई राजा मिर्च दो सौ ग्राम एक पेटी",
+     "wer": 0.0
+    },
+    {
+     "note_id": "vn_139",
+     "category": "correction",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "BIS-MAR-100",
+       96
+      ]
+     ],
+     "observed_lines": [
+      [
+       "BIS-MAR-100",
+       96
+      ]
+     ],
+     "seconds": 0.02514531699989675,
+     "llm_calls": 0,
+     "transcript": "तीन पेटी निम्बस मेरी सौ ग्राम नहीं नहीं दो पेटी ही भेजना",
+     "wer": 0.09090909090909091
+    },
+    {
+     "note_id": "vn_140",
+     "category": "correction",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "SPC-JER-100",
+       48
+      ]
+     ],
+     "observed_lines": [
+      [
+       "SPC-JER-100",
+       48
+      ]
+     ],
+     "seconds": 0.025152769999976954,
+     "llm_calls": 0,
+     "transcript": "मसाला महल जीरा पाउडर सौ ग्राम एक पेटी और गर्म मसाला दो सौ ग्राम अरे नहीं गर्म मसाला रहने दो सिर्फ जीरा",
+     "wer": 0.1111111111111111
+    },
+    {
+     "note_id": "vn_143",
+     "category": "reorder",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "DET-CLQ-1000",
+       36
+      ],
+      [
+       "NMK-MIX-400",
+       36
+      ],
+      [
+       "OIL-CTS-5000",
+       4
+      ],
+      [
+       "SOP-SDL-75",
+       144
+      ],
+      [
+       "SPC-RHL-100",
+       96
+      ],
+      [
+       "TEA-MSL-250",
+       72
+      ]
+     ],
+     "observed_lines": [
+      [
+       "DET-CLQ-1000",
+       36
+      ],
+      [
+       "NMK-MIX-400",
+       36
+      ],
+      [
+       "OIL-CTS-5000",
+       4
+      ],
+      [
+       "SOP-SDL-75",
+       144
+      ],
+      [
+       "SPC-RHL-100",
+       96
+      ],
+      [
+       "TEA-MSL-250",
+       72
+      ]
+     ],
+     "seconds": 0.028806789000100252,
+     "llm_calls": 0,
+     "transcript": "पिछली बार जैसा ही ऑर्डर भेज दो",
+     "wer": 0.0
+    },
+    {
+     "note_id": "vn_146",
+     "category": "short_stock",
+     "expected_action": "clarify",
+     "observed_action": "clarify",
+     "expected_lines": [
+      [
+       "TEA-GRN-500",
+       24
+      ]
+     ],
+     "observed_lines": [
+      [
+       "TEA-GRN-500",
+       24
+      ]
+     ],
+     "seconds": 0.024559375000080763,
+     "llm_calls": 0,
+     "transcript": "पहाड़ी ग्रीन टी आधा किलो एक पेटी",
+     "wer": 0.0
+    },
+    {
+     "note_id": "vn_149",
+     "category": "over_credit",
+     "expected_action": "owner_approval",
+     "observed_action": "clarify",
+     "expected_lines": [
+      [
+       "TEA-PRM-1000",
+       48
+      ]
+     ],
+     "observed_lines": [],
+     "seconds": 0.931197758000053,
+     "llm_calls": 1,
+     "transcript": "सूरज प्र्रीमियम कड़क एक किलो वाला चार पेटी",
+     "wer": 0.125
+    },
+    {
+     "note_id": "vn_152",
+     "category": "question",
+     "expected_action": "answer_question",
+     "observed_action": "answer_question",
+     "expected_lines": [],
+     "observed_lines": [],
+     "seconds": 0.011138483999957316,
+     "llm_calls": 0,
+     "transcript": "सूरज प्रीमियम आधा किलो पे अभी कोई स्कीम चल रही है क्या",
+     "wer": 0.0
+    }
+   ],
+   "relabelled": "vn_117 relabelled 2026-12-10: 'laal packet chai' is shared by all Suraj Chai products, so asking is correct"
+  }
+ },
+ "llm_usage": {
+  "calls": 5,
+  "cached": 49,
+  "prompt_tokens": 1808,
+  "completion_tokens": 1130,
+  "fallbacks": 0
+ }
+}

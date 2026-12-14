@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"पहाड़ी ग्रीन टी आधा किलो","qty":1,"spoken_unit":"पेटी"}],"question":null,"delivery_hint":null}

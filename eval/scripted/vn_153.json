@@ -1,0 +1,17 @@
+{
+  "note_id": "vn_153",
+  "audio": "audio/vn_153.ogg",
+  "speaker": "unrecorded",
+  "language": "gu",
+  "noise": "quiet",
+  "category": "question",
+  "split": "test",
+  "retailer_id": "R-007",
+  "reference_transcript": "Haldi sabun par koi offer chhe?",
+  "expected": {
+    "action": "answer_question",
+    "answer_must": [
+      "3%|3 %|૩%|३%|3 ટકા|3 टका|3 percent"
+    ]
+  }
+}

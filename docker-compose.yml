@@ -1,0 +1,42 @@
+services:
+  bot:
+    restart: unless-stopped
+    build:
+      context: .
+      args:
+        PROFILE: ${PROFILE:-lite}
+    env_file: .env
+    environment:
+      DATABASE_URL: sqlite:////app/state/bolorder.db
+      CHECKPOINT_DB: /app/state/checkpoints.db
+      # full profile: IndicConformer reads its files from the mounted folder instead of
+      # downloading 646 MB (run scripts/download_models.py on the host first)
+      INDIC_ASR_MODEL_DIR: /app/models/indic-conformer
+    volumes:
+      - state:/app/state
+      - ./models:/app/models:ro
+      - hf-cache:/root/.cache/huggingface   # e5 embeddings: downloaded once, not per container
+
+  dashboard:
+    restart: unless-stopped
+    build:
+      context: .
+      args:
+        PROFILE: ${PROFILE:-lite}
+    command: streamlit run dashboard/app.py --server.port 8501 --server.address 0.0.0.0
+    env_file: .env
+    environment:
+      DATABASE_URL: sqlite:////app/state/bolorder.db
+      CHECKPOINT_DB: /app/state/checkpoints.db
+    ports:
+      - "127.0.0.1:8501:8501"   # approves orders and has no login: keep it off the internet
+    volumes:
+      - state:/app/state
+      - ./results:/app/results
+      - hf-cache:/root/.cache/huggingface
+
+volumes:
+  state:
+  hf-cache:
+
+# Tracing uses Langfuse Cloud (free Hobby plan) via LANGFUSE_* in .env.

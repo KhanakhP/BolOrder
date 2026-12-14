@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"तिलक सनफ्लावर ऑयल एक लीटर","qty":1,"spoken_unit":"पेटी"}],"question":null,"delivery_hint":null}

@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_119",
+  "audio": "audio/vn_119.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "aliases",
+  "split": "dev",
+  "retailer_id": "R-024",
+  "reference_transcript": "Swarn ka 15 litre wala mungfali tel, do dabba",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "OIL-GNT-15000",
+        "qty": 2,
+        "unit": "unit"
+      }
+    ]
+  }
+}

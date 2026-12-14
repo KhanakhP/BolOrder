@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"Chamak liquid 1 litre","qty":2,"spoken_unit":"cases"}],"question":null,"delivery_hint":null}

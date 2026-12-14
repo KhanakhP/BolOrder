@@ -1,0 +1,1 @@
+{"sku":"OIL-GNT-15000","unsure":false,"reason":"The mention specifies Swarn brand, groundnut oil, and 15 litre size, which matches OIL-GNT-15000."}

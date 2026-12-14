@@ -1,0 +1,1 @@
+{"sku": null, "unsure": true, "reason":"The mention \"Bhujia ke 10 wala\" does not specify a brand or pack size, and none of the candidate products match a 10‑gram or 10‑piece variant. Therefore the exact SKU cannot be determined."}

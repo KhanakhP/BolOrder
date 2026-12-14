@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"Swarn groundnut oil 15 litre wala","qty":8,"spoken_unit":"dabba"},{"mention":"Tilak cottonseed 15 litre","qty":10,"spoken_unit":"dabba"}],"question":null,"delivery_hint":null}

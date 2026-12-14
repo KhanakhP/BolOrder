@@ -1,0 +1,31 @@
+{
+  "note_id": "vn_111",
+  "audio": "audio/vn_111.ogg",
+  "speaker": "unrecorded",
+  "language": "en",
+  "noise": "quiet",
+  "category": "multi_item",
+  "split": "test",
+  "retailer_id": "R-006",
+  "reference_transcript": "Order: 10 packets Khet Fresh basmati 5 kg, 20 packets poha 500 gram, 20 packets sooji 500 gram",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "STP-BSM-5000",
+        "qty": 10,
+        "unit": "unit"
+      },
+      {
+        "sku": "STP-PHA-500",
+        "qty": 20,
+        "unit": "unit"
+      },
+      {
+        "sku": "STP-SJI-500",
+        "qty": 20,
+        "unit": "unit"
+      }
+    ]
+  }
+}

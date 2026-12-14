@@ -1,0 +1,46 @@
+{
+  "note_id": "vn_143",
+  "audio": "audio/vn_143.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "reorder",
+  "split": "dev",
+  "retailer_id": "R-007",
+  "reference_transcript": "Pichli baar jaisa hi order bhej do",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "OIL-CTS-5000",
+        "qty": 4,
+        "unit": "unit"
+      },
+      {
+        "sku": "DET-CLQ-1000",
+        "qty": 36,
+        "unit": "unit"
+      },
+      {
+        "sku": "SPC-RHL-100",
+        "qty": 96,
+        "unit": "unit"
+      },
+      {
+        "sku": "NMK-MIX-400",
+        "qty": 36,
+        "unit": "unit"
+      },
+      {
+        "sku": "TEA-MSL-250",
+        "qty": 72,
+        "unit": "unit"
+      },
+      {
+        "sku": "SOP-SDL-75",
+        "qty": 144,
+        "unit": "unit"
+      }
+    ]
+  }
+}

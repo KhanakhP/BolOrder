@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"Safedi powder 1 kg","qty":1,"spoken_unit":"case"},{"mention":"Safedi bar 150 gram","qty":2,"spoken_unit":"cases"},{"mention":"Chamak powder 500 gram","qty":1,"spoken_unit":"case"}],"question":null,"delivery_hint":null}

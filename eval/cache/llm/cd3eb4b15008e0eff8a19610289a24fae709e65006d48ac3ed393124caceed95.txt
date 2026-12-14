@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"भुजिया के दस वाले पैकेट चटपटा वाले","qty":5,"spoken_unit":"लड़गे"}],"question":null,"delivery_hint":null}

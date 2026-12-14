@@ -1,0 +1,51 @@
+{
+  "note_id": "vn_145",
+  "audio": "audio/vn_145.ogg",
+  "speaker": "unrecorded",
+  "language": "hi-en",
+  "noise": "quiet",
+  "category": "reorder",
+  "split": "test",
+  "retailer_id": "R-009",
+  "reference_transcript": "Same as last week, plus ek peti Crispo butter 200 gram extra",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "SOP-NEM-75",
+        "qty": 144,
+        "unit": "unit"
+      },
+      {
+        "sku": "BIS-GLU-100",
+        "qty": 96,
+        "unit": "unit"
+      },
+      {
+        "sku": "SPC-JER-100",
+        "qty": 144,
+        "unit": "unit"
+      },
+      {
+        "sku": "BIS-CHC-400",
+        "qty": 24,
+        "unit": "unit"
+      },
+      {
+        "sku": "NMK-ALS-40",
+        "qty": 60,
+        "unit": "unit"
+      },
+      {
+        "sku": "SPC-GRM-500",
+        "qty": 36,
+        "unit": "unit"
+      },
+      {
+        "sku": "BIS-BTR-200",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

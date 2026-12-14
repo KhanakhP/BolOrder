@@ -1,0 +1,1 @@
+{"sku":"DET-CLQ-500","unsure":false,"reason":"Exact match on brand Chamak, product type Liquid, and size 500ml"}

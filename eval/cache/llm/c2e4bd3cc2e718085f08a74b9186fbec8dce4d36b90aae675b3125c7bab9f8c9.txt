@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"खेत फ्रेश आटा पाँच किलो वाला","qty":10,"spoken_unit":"पैकेट"}],"question":null,"delivery_hint":null}

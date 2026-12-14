@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"Swarn rai nu tel paanch litre vadu","qty":2,"spoken_unit":"peti"}],"question":null,"delivery_hint":null}

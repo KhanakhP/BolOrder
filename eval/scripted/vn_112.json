@@ -1,0 +1,26 @@
+{
+  "note_id": "vn_112",
+  "audio": "audio/vn_112.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "multi_item",
+  "split": "dev",
+  "retailer_id": "R-024",
+  "reference_transcript": "Kesar Glow haldi sabun 75 gram do peti aur Neelam neem 125 gram ek peti",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "SOP-HLD-75",
+        "qty": 2,
+        "unit": "case"
+      },
+      {
+        "sku": "SOP-NEM-125",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

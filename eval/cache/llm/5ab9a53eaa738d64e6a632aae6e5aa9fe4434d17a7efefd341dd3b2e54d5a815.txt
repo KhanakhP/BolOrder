@@ -1,0 +1,1 @@
+{"sku":"DET-CPW-4000","unsure":false,"reason":"The mention specifies a big (4 kg) bag of Chamak powder, matching the 4000 g candidate."}

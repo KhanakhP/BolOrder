@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_142",
+  "audio": "audio/vn_142.ogg",
+  "speaker": "unrecorded",
+  "language": "gu",
+  "noise": "quiet",
+  "category": "correction",
+  "split": "test",
+  "retailer_id": "R-018",
+  "reference_transcript": "Nimbus cream orange 200 gram ek peti, na na, be peti",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "BIS-CRO-200",
+        "qty": 2,
+        "unit": "case"
+      }
+    ]
+  }
+}

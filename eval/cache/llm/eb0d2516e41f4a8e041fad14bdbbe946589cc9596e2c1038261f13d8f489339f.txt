@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"स्वर्ण का पंद्रह लीटर वाला मूँगफली तेल","qty":2,"spoken_unit":"डब्बा"}],"question":null,"delivery_hint":null}

@@ -1,0 +1,529 @@
+{
+  "split": "test",
+  "text": "reference",
+  "runs": [
+    {
+      "match_min_score": "default",
+      "metrics": {
+        "notes": 19,
+        "action_accuracy": 1.0,
+        "line_precision": 1.0,
+        "line_recall": 1.0,
+        "exact_order_match": 1.0,
+        "false_confirm_rate": 0.0,
+        "unnecessary_clarification_rate": 0.0,
+        "median_seconds": 0.034093295000047874,
+        "answer_accuracy": 1.0
+      },
+      "notes": [
+        {
+          "note_id": "vn_103",
+          "category": "clean_single",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "SPC-KTK-100",
+              24
+            ]
+          ],
+          "observed_lines": [
+            [
+              "SPC-KTK-100",
+              24
+            ]
+          ],
+          "seconds": 0.04556520500000261,
+          "llm_calls": 0,
+          "reply": "कृपया अपना ऑर्डर देखें:\n- Rasoi Raja Kitchen King 100g: 24 units, Rs 728.16\nकुल: Rs 728.16\nकृपया पुष्टि करें या बताइए क्या बदलना है?",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_106",
+          "category": "clean_single",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "OIL-SUN-1000",
+              12
+            ]
+          ],
+          "observed_lines": [
+            [
+              "OIL-SUN-1000",
+              12
+            ]
+          ],
+          "seconds": 0.026809167999999772,
+          "llm_calls": 0,
+          "reply": "आपका ऑर्डर: Tilak Sunflower Oil 1000ml – 12 यूनिट, कुल ₹1900.8। कृपया पुष्टि करें या बताइए क्या बदलना है।",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_108",
+          "category": "multi_item",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "DET-BAR-150",
+              96
+            ],
+            [
+              "DET-CPW-500",
+              24
+            ],
+            [
+              "DET-PWD-1000",
+              12
+            ]
+          ],
+          "observed_lines": [
+            [
+              "DET-BAR-150",
+              96
+            ],
+            [
+              "DET-CPW-500",
+              24
+            ],
+            [
+              "DET-PWD-1000",
+              12
+            ]
+          ],
+          "seconds": 0.04920565500003704,
+          "llm_calls": 0,
+          "reply": "Your order: Safedi Powder 1000g – 12 units + 1 free (Rs 884.16); Safedi Bar 150g – 96 units (Rs 832.32); Chamak Powder 500g – 24 units (Rs 1040.16). Total Rs 2756.64. Please confirm or tell me what to change.",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_111",
+          "category": "multi_item",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "STP-BSM-5000",
+              10
+            ],
+            [
+              "STP-PHA-500",
+              20
+            ],
+            [
+              "STP-SJI-500",
+              20
+            ]
+          ],
+          "observed_lines": [
+            [
+              "STP-BSM-5000",
+              10
+            ],
+            [
+              "STP-PHA-500",
+              20
+            ],
+            [
+              "STP-SJI-500",
+              20
+            ]
+          ],
+          "seconds": 0.04619601000001694,
+          "llm_calls": 0,
+          "reply": "Your order: Khet Fresh Basmati Rice 5000g – 10 units, Rs 5104; Khet Fresh Poha 500g – 20 units, Rs 880; Khet Fresh Sooji 500g – 20 units, Rs 880. Total Rs 6864. Please confirm or tell me what to change.",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_114",
+          "category": "multi_item",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "TEA-ELC-500",
+              24
+            ],
+            [
+              "TEA-MSL-250",
+              48
+            ]
+          ],
+          "observed_lines": [
+            [
+              "TEA-ELC-500",
+              24
+            ],
+            [
+              "TEA-MSL-250",
+              48
+            ]
+          ],
+          "seconds": 0.03855140300004223,
+          "llm_calls": 0,
+          "reply": "Suraj Chai Masala Chai 250g – 48 units, Rs 2912.64; Suraj Chai Elaichi 500g – 24 units, Rs 2912.40. Total Rs 5825.04. Please confirm or tell me what to change.",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_117",
+          "category": "aliases",
+          "expected_action": "clarify",
+          "observed_action": "clarify",
+          "expected_lines": [],
+          "observed_lines": [],
+          "seconds": 0.025547309999979007,
+          "llm_calls": 0,
+          "reply": "कृपया बताइए कि आप \"Suraj ki laal packet wali chai paav kilo\" के लिए कौन सा विकल्प चाहते हैं: Suraj Chai Elaichi 250g, Suraj Chai Masala Chai 250g या Suraj Chai Premium Dust 250g?",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_120",
+          "category": "aliases",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "SPC-CMS-50",
+              24
+            ]
+          ],
+          "observed_lines": [
+            [
+              "SPC-CMS-50",
+              24
+            ]
+          ],
+          "seconds": 0.02554838900005052,
+          "llm_calls": 0,
+          "reply": "Masala Mahal Chai Masala 50g – 24 यूनिट, कुल ₹416.16। कृपया पुष्टि करें या बताइए क्या बदलना है।",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_124",
+          "category": "confusable",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "NMK-BHJ-400",
+              12
+            ],
+            [
+              "NMK-DBH-400",
+              12
+            ]
+          ],
+          "observed_lines": [
+            [
+              "NMK-BHJ-400",
+              12
+            ],
+            [
+              "NMK-DBH-400",
+              12
+            ]
+          ],
+          "seconds": 0.035556520999989516,
+          "llm_calls": 0,
+          "reply": "आपका ऑर्डर: Desi Swad Bhujia 400g - 12 यूनिट, Rs 950.4; Chatpata Bhujia 400g - 12 यूनिट, Rs 1003.2. कुल Rs 1953.6. कृपया पुष्टि करें या बदलाव बताएं।",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_127",
+          "category": "gujarati",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "OIL-MST-5000",
+              8
+            ]
+          ],
+          "observed_lines": [
+            [
+              "OIL-MST-5000",
+              8
+            ]
+          ],
+          "seconds": 0.03476370800001405,
+          "llm_calls": 0,
+          "reply": "Swarn Kachi Ghani Mustard Oil 5000ml: 8 યુનિટ, રૂ. 6240.96\nકુલ: રૂ. 6240.96\nકૃપા કરીને પુષ્ટિ કરો, અથવા શું બદલવું છે?",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_130",
+          "category": "gujarati",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "TEA-MSL-500",
+              24
+            ]
+          ],
+          "observed_lines": [
+            [
+              "TEA-MSL-500",
+              24
+            ]
+          ],
+          "seconds": 0.02940120300002036,
+          "llm_calls": 0,
+          "reply": "તમારો ઓર્ડર: - Suraj Chai Masala Chai 500g: 24 યુનિટ, Rs 2912.4. કુલ Rs 2912.4. કૃપા કરીને પુષ્ટિ કરો?",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_133",
+          "category": "gujarati",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "DET-CLQ-500",
+              48
+            ]
+          ],
+          "observed_lines": [
+            [
+              "DET-CLQ-500",
+              48
+            ]
+          ],
+          "seconds": 0.024917656999946303,
+          "llm_calls": 0,
+          "reply": "તમારો ઓર્ડર: Chamak Liquid 500ml – 48 યુનિટ, રૂ. 4056.48. કુલ રૂ. 4056.48. કૃપા કરીને પુષ્ટિ કરો અથવા બદલાવ જણાવો.",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_136",
+          "category": "mixed_language",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "SPC-RDN-100",
+              96
+            ],
+            [
+              "SPC-RHL-100",
+              48
+            ]
+          ],
+          "observed_lines": [
+            [
+              "SPC-RDN-100",
+              96
+            ],
+            [
+              "SPC-RHL-100",
+              48
+            ]
+          ],
+          "seconds": 0.04254308199995194,
+          "llm_calls": 0,
+          "reply": "Rasoi Raja Dhaniya Powder 100g: 96 यूनिट, ₹2956.8\nRasoi Raja Haldi Powder 100g: 48 यूनिट, ₹1478.4\nकुल ₹4435.2। पुष्टि करें या बताइए क्या बदलना है?",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_139",
+          "category": "correction",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "BIS-MAR-100",
+              96
+            ]
+          ],
+          "observed_lines": [
+            [
+              "BIS-MAR-100",
+              96
+            ]
+          ],
+          "seconds": 0.02583053800003654,
+          "llm_calls": 0,
+          "reply": "Nimbus Marie 100g: 96 यूनिट + 8 फ्री, Rs 844.8. कुल: Rs 844.8. कृपया पुष्टि करें या बताइए क्या बदलना है?",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_142",
+          "category": "correction",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "BIS-CRO-200",
+              48
+            ]
+          ],
+          "observed_lines": [
+            [
+              "BIS-CRO-200",
+              48
+            ]
+          ],
+          "seconds": 0.02883049799993387,
+          "llm_calls": 0,
+          "reply": "Nimbus Cream Orange 200g: 48 યુનિટ, રૂ. 832.32. કુલ રૂ. 832.32. કૃપા કરીને પુષ્ટિ કરો અથવા શું બદલવું છે?",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_145",
+          "category": "reorder",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "BIS-BTR-200",
+              24
+            ],
+            [
+              "BIS-CHC-400",
+              24
+            ],
+            [
+              "BIS-GLU-100",
+              96
+            ],
+            [
+              "NMK-ALS-40",
+              60
+            ],
+            [
+              "SOP-NEM-75",
+              144
+            ],
+            [
+              "SPC-GRM-500",
+              36
+            ],
+            [
+              "SPC-JER-100",
+              144
+            ]
+          ],
+          "observed_lines": [
+            [
+              "BIS-BTR-200",
+              24
+            ],
+            [
+              "BIS-CHC-400",
+              24
+            ],
+            [
+              "BIS-GLU-100",
+              96
+            ],
+            [
+              "NMK-ALS-40",
+              60
+            ],
+            [
+              "SOP-NEM-75",
+              144
+            ],
+            [
+              "SPC-GRM-500",
+              36
+            ],
+            [
+              "SPC-JER-100",
+              144
+            ]
+          ],
+          "seconds": 0.03763255100000151,
+          "llm_calls": 0,
+          "reply": "आपका ऑर्डर: Neelam Neem 75g - 144 यूनिट, Nimbus Glucose 100g - 96 यूनिट, Masala Mahal Jeera Powder 100g - 144 यूनिट, Crispo Chocolate 400g - 24 यूनिट, Chatpata Aloo Sev 40g - 60 यूनिट, Masala Mahal Garam Masala 500g - 36 यूनिट, Crispo Butter 200g - 24 यूनिट। कुल Rs 15279.2। कृपया पुष्टि करें या बदलाव बताएं।",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_148",
+          "category": "short_stock",
+          "expected_action": "clarify",
+          "observed_action": "clarify",
+          "expected_lines": [
+            [
+              "SPC-GRM-100",
+              48
+            ],
+            [
+              "SPC-HAL-50",
+              96
+            ]
+          ],
+          "observed_lines": [
+            [
+              "SPC-GRM-100",
+              48
+            ],
+            [
+              "SPC-HAL-50",
+              96
+            ]
+          ],
+          "seconds": 0.03875930599997446,
+          "llm_calls": 0,
+          "reply": "Masala Mahal Garam Masala 100g अभी स्टॉक में नहीं है। अगले स्टॉक की तिथि 12‑Dec‑2026 है। क्या मैं उपलब्ध चीज़ें भेज दूँ?",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_150",
+          "category": "over_credit",
+          "expected_action": "owner_approval",
+          "observed_action": "owner_approval",
+          "expected_lines": [
+            [
+              "TEA-KDK-500",
+              24
+            ]
+          ],
+          "observed_lines": [
+            [
+              "TEA-KDK-500",
+              24
+            ]
+          ],
+          "seconds": 0.034093295000047874,
+          "llm_calls": 0,
+          "reply": "તમારો ઓર્ડર માલિકની મંજૂરી માટે મોકલવામાં આવ્યો છે. અંતિમ વિગતો જલ્દી જ અહીં મળશે.",
+          "answer_ok": null
+        },
+        {
+          "note_id": "vn_153",
+          "category": "question",
+          "expected_action": "answer_question",
+          "observed_action": "answer_question",
+          "expected_lines": [],
+          "observed_lines": [],
+          "seconds": 0.02269023799999559,
+          "llm_calls": 0,
+          "reply": "હા, કેસર ગ્લો હલદી સાબુ (125 g અને 75 g) પર 3% ડિસ્કાઉન્ટ છે. આ ઓફર circular_soap_spices.pdf માં દર્શાવેલ છે. શું તમે ઓર્ડર આપશો?",
+          "answer_ok": true
+        },
+        {
+          "note_id": "vn_157",
+          "category": "question",
+          "expected_action": "answer_question",
+          "observed_action": "answer_question",
+          "expected_lines": [],
+          "observed_lines": [],
+          "seconds": 0.02498381199995947,
+          "llm_calls": 0,
+          "reply": "હા, Safedi Powder 1 kg (detergent) માટે 12 પેકેટ ખરીદો તો 1 પેકેટ મફત મળશે (buy 12 get 1 free). (circular_detergent_policy.pdf)",
+          "answer_ok": true
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "calls": 0,
+    "cached": 42,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "fallbacks": 0
+  }
+}

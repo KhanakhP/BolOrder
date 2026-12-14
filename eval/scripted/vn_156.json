@@ -1,0 +1,20 @@
+{
+  "note_id": "vn_156",
+  "audio": "audio/vn_156.ogg",
+  "speaker": "unrecorded",
+  "language": "en",
+  "noise": "quiet",
+  "category": "question",
+  "split": "dev",
+  "retailer_id": "R-013",
+  "reference_transcript": "Is there any discount on Swarn 15 litre groundnut oil right now?",
+  "expected": {
+    "action": "answer_question",
+    "answer_must": [
+      "no |not |isn't|there is no|no active|no current|expired|ended"
+    ],
+    "answer_must_not": [
+      "you get 5|5% off on|5% discount on|currently 5%|is 5% off"
+    ]
+  }
+}

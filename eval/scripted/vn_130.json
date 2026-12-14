@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_130",
+  "audio": "audio/vn_130.ogg",
+  "speaker": "unrecorded",
+  "language": "gu",
+  "noise": "quiet",
+  "category": "gujarati",
+  "split": "test",
+  "retailer_id": "R-007",
+  "reference_transcript": "સૂરજ મસાલા ચા અડધો કિલો, એક પેટી મોકલજો",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "TEA-MSL-500",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

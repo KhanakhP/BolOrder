@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"Tilak sunflower oil ek litre ki","qty":1,"spoken_unit":"peti"}],"question":null,"delivery_hint":null}

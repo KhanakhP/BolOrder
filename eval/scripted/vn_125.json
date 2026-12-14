@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_125",
+  "audio": "audio/vn_125.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "confusable",
+  "split": "dev",
+  "retailer_id": "R-028",
+  "reference_transcript": "Rasoi Raja mirch 200 gram ek peti",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "SPC-RMR-200",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

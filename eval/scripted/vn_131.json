@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_131",
+  "audio": "audio/vn_131.ogg",
+  "speaker": "unrecorded",
+  "language": "gu",
+  "noise": "quiet",
+  "category": "gujarati",
+  "split": "dev",
+  "retailer_id": "R-018",
+  "reference_transcript": "Pahadi gold leaf chaa 250 gram, chaar darjan",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "TEA-GLD-250",
+        "qty": 4,
+        "unit": "dozen"
+      }
+    ]
+  }
+}

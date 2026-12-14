@@ -1,0 +1,22 @@
+{
+  "note_id": "vn_146",
+  "audio": "audio/vn_146.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "short_stock",
+  "split": "dev",
+  "retailer_id": "R-024",
+  "reference_transcript": "Pahadi green tea aadha kilo ek peti",
+  "expected": {
+    "action": "clarify",
+    "clarify_reason": "short_stock",
+    "lines": [
+      {
+        "sku": "TEA-GRN-500",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"Khet Fresh besan ek kilo vadu","qty":10,"spoken_unit":"packet"},{"mention":"basmati chokha ek kilo","qty":10,"spoken_unit":"packet"}],"question":null,"delivery_hint":null}

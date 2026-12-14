@@ -1,0 +1,20 @@
+{
+  "note_id": "vn_117",
+  "audio": "audio/vn_117.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "aliases",
+  "split": "test",
+  "retailer_id": "R-028",
+  "reference_transcript": "Suraj ki laal packet wali chai paav kilo, ek peti",
+  "expected": {
+    "action": "clarify",
+    "clarify_reason": "ambiguous_sku",
+    "candidate_skus": [
+      "TEA-PRM-250",
+      "TEA-ELC-250",
+      "TEA-MSL-250"
+    ]
+  }
+}

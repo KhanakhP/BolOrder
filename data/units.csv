@@ -1,0 +1,8 @@
+spoken,canonical,note
+peti,case,multiply by case_qty
+box,case,
+dabba,unit,
+packet,unit,
+ladi,strip,sachet strips; set strip_qty per product
+darjan,dozen,12 units
+kilo,kg,convert using pack_size

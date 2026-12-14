@@ -1,0 +1,29 @@
+{
+  "note_id": "vn_018",
+  "audio": "audio/vn_018.ogg",
+  "speaker": "S02",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "multi_item",
+  "split": "dev",
+  "retailer_id": "R-020",
+  "reference_transcript": "Do peti Suraj premium kadak aadha kilo aur paanch darjan Nimbus Marie sau gram wala bhej dena kal tak",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "TEA-PRM-500",
+        "qty": 2,
+        "unit": "case",
+        "mention": "Suraj premium kadak aadha kilo"
+      },
+      {
+        "sku": "BIS-MAR-100",
+        "qty": 5,
+        "unit": "dozen",
+        "mention": "Nimbus Marie sau gram wala"
+      }
+    ],
+    "delivery_hint": "tomorrow"
+  }
+}

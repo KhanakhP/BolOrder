@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"केसर ग्ो हल्दी साबुन पचहत्तर ग्राम","qty":2,"spoken_unit":"पेठे"},{"mention":"नीलम नीम एक सौ पचीस ग्राम","qty":1,"spoken_unit":"पेठे"}],"question":null,"delivery_hint":null}

@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"रसोई राजा किचन किंग सौ ग्राम","qty":2,"spoken_unit":"दर्जन"}],"question":null,"delivery_hint":null}

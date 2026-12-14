@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_127",
+  "audio": "audio/vn_127.ogg",
+  "speaker": "unrecorded",
+  "language": "gu",
+  "noise": "quiet",
+  "category": "gujarati",
+  "split": "test",
+  "retailer_id": "R-007",
+  "reference_transcript": "Swarn rai nu tel paanch litre vadu, be peti mokli dejo",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "OIL-MST-5000",
+        "qty": 2,
+        "unit": "case"
+      }
+    ]
+  }
+}

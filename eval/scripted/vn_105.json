@@ -1,0 +1,22 @@
+{
+  "note_id": "vn_105",
+  "audio": "audio/vn_105.ogg",
+  "speaker": "unrecorded",
+  "language": "en",
+  "noise": "quiet",
+  "category": "clean_single",
+  "split": "dev",
+  "retailer_id": "R-006",
+  "reference_transcript": "Need 5 dozen Crispo butter biscuit 100 gram",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "BIS-BTR-100",
+        "qty": 5,
+        "unit": "dozen",
+        "mention": "Crispo butter biscuit 100 gram"
+      }
+    ]
+  }
+}

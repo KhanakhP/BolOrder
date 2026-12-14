@@ -1,0 +1,1 @@
+{"intent":"question","lines":[],"question":"Is there any offer on Haldi sabun?","delivery_hint":null}

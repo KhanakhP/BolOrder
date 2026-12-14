@@ -1,0 +1,1 @@
+{"sku":null,"unsure":true,"reason":"The mention does not specify the brand (Chatpata or Desi Swad) nor the pack size (40g, 200g, 400g), so it is unclear which candidate is meant."}

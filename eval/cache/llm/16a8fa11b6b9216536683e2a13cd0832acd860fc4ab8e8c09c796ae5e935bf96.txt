@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"Masala Mahal haldi 100 gram","qty":2,"spoken_unit":"darjan"},{"mention":"mirch 100 gram","qty":2,"spoken_unit":"darjan"},{"mention":"dhaniya 100 gram","qty":1,"spoken_unit":"darjan"}],"question":null,"delivery_hint":null}

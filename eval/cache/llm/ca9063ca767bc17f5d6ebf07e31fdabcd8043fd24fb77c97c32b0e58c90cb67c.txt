@@ -1,0 +1,1 @@
+{"intent":"question","lines":[],"question":"Is there any scheme on Nimbus Marie 100 gram?","delivery_hint":null}

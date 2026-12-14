@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_138",
+  "audio": "audio/vn_138.ogg",
+  "speaker": "unrecorded",
+  "language": "hi-en",
+  "noise": "quiet",
+  "category": "mixed_language",
+  "split": "dev",
+  "retailer_id": "R-006",
+  "reference_transcript": "Glucose biscuit Nimbus wala 400 gram, 2 cases",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "BIS-GLU-400",
+        "qty": 2,
+        "unit": "case"
+      }
+    ]
+  }
+}

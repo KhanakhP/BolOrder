@@ -1,0 +1,22 @@
+{
+  "note_id": "vn_102",
+  "audio": "audio/vn_102.ogg",
+  "speaker": "unrecorded",
+  "language": "en",
+  "noise": "quiet",
+  "category": "clean_single",
+  "split": "dev",
+  "retailer_id": "R-013",
+  "reference_transcript": "Send 2 cases of Chamak liquid 1 litre",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "DET-CLQ-1000",
+        "qty": 2,
+        "unit": "case",
+        "mention": "Chamak liquid 1 litre"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+{"sku":"TEA-GRN-500","unsure":false,"reason":"The mention specifies Pahadi Green Tea and half a kilo (500g), which matches the TEA-GRN-500 candidate."}

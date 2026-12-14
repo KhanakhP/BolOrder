@@ -1,0 +1,1 @@
+{"sku":"SPC-DHN-100","unsure":false,"reason":"Brand not mentioned, but another item in the same message is Masala Mahal, so the coriander is inferred to be Masala Mahal 100g"}

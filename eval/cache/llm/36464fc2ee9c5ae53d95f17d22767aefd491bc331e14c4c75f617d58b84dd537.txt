@@ -1,0 +1,1 @@
+{"sku":"BIS-GLU-200","unsure":false,"reason":"The mention specifies Nimbus (निम्बस) Glucose 200g, which directly matches candidate BIS-GLU-200."}

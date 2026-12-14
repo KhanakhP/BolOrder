@@ -1,0 +1,1 @@
+{"sku":"SPC-MRC-100","unsure":false,"reason":"Brand not mentioned but other items in the message use Masala Mahal, so the mirch is inferred to be Masala Mahal Mirch Powder"}

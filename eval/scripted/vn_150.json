@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_150",
+  "audio": "audio/vn_150.ogg",
+  "speaker": "unrecorded",
+  "language": "gu",
+  "noise": "quiet",
+  "category": "over_credit",
+  "split": "test",
+  "retailer_id": "R-002",
+  "reference_transcript": "Pahadi kadak 500 gram ek peti mokli do",
+  "expected": {
+    "action": "owner_approval",
+    "lines": [
+      {
+        "sku": "TEA-KDK-500",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

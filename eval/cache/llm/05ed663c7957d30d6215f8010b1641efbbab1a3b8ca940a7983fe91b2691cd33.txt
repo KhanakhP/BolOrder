@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"चटपटा भुजिया दो सौ ग्राम","qty":2,"spoken_unit":"पेटी"},{"mention":"मूँग दाल दो सौ ग्राम","qty":1,"spoken_unit":"पेटी"},{"mention":"देसी स्वाद मठरी चालीस ग्राम","qty":3,"spoken_unit":"दर्जन"}],"question":null,"delivery_hint":null}

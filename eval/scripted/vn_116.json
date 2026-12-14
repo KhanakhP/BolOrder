@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_116",
+  "audio": "audio/vn_116.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "aliases",
+  "split": "dev",
+  "retailer_id": "R-024",
+  "reference_transcript": "Marie ke dus rupaye wale Nimbus, chaar darjan",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "BIS-MAR-100",
+        "qty": 4,
+        "unit": "dozen"
+      }
+    ]
+  }
+}

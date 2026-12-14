@@ -1,0 +1,1 @@
+{"intent":"question","lines":[],"question":"Is there any scheme running on Suraj Premium half kilo?","delivery_hint":null}

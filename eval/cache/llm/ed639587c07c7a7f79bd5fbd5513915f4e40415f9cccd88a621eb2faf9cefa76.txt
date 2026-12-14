@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"सूरज प्र्रीमियम कड़क एक किलो वाला","qty":4,"spoken_unit":"पेटी"}],"question":null,"delivery_hint":null}

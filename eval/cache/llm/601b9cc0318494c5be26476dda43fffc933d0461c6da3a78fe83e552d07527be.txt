@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"Khet Fresh basmati 5 kg","qty":10,"spoken_unit":"packets"},{"mention":"poha 500 gram","qty":20,"spoken_unit":"packets"},{"mention":"sooji 500 gram","qty":20,"spoken_unit":"packets"}],"question":null,"delivery_hint":null}

@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_141",
+  "audio": "audio/vn_141.ogg",
+  "speaker": "unrecorded",
+  "language": "en",
+  "noise": "quiet",
+  "category": "correction",
+  "split": "dev",
+  "retailer_id": "R-013",
+  "reference_transcript": "2 cases Crispo chocolate 200 gram, sorry I mean 400 gram",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "BIS-CHC-400",
+        "qty": 2,
+        "unit": "case"
+      }
+    ]
+  }
+}

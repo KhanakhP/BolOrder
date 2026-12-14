@@ -1,0 +1,26 @@
+{
+  "note_id": "vn_136",
+  "audio": "audio/vn_136.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "mixed_language",
+  "split": "test",
+  "retailer_id": "R-024",
+  "reference_transcript": "भैया, रसोई राजा धनिया पाउडर 100 ग्राम दो पेटी और रसोई राजा हल्दी 100 ग्राम एक पेटी",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "SPC-RDN-100",
+        "qty": 2,
+        "unit": "case"
+      },
+      {
+        "sku": "SPC-RHL-100",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

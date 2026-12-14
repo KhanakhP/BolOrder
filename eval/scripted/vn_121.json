@@ -1,0 +1,15 @@
+{
+  "note_id": "vn_121",
+  "audio": "audio/vn_121.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "clean_single",
+  "split": "dev",
+  "retailer_id": "R-028",
+  "reference_transcript": "Rasoi Raja haldi 200 gram, paanch",
+  "expected": {
+    "action": "clarify",
+    "clarify_reason": "missing_qty"
+  }
+}

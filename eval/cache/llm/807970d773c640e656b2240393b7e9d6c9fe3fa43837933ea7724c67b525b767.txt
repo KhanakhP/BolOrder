@@ -1,0 +1,1 @@
+{"sku":"SPC-DHN-100","unsure":false,"reason":"Brand not mentioned but Masala Mahal appears elsewhere in the same message, so the dhaniya is inferred to be Masala Mahal 100 g"}

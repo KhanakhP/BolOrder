@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"Crispo butter biscuit 100 gram","qty":5,"spoken_unit":"dozen"}],"question":null,"delivery_hint":null}

@@ -1,0 +1,22 @@
+{
+  "note_id": "vn_113",
+  "audio": "audio/vn_113.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "multi_item",
+  "split": "dev",
+  "retailer_id": "R-028",
+  "reference_transcript": "Desi Swad navratan 200 gram aur Chatpata aloo sev 200 gram bhej dena, aur ek peti chana dal 40 gram",
+  "expected": {
+    "action": "clarify",
+    "clarify_reason": "missing_qty",
+    "lines": [
+      {
+        "sku": "NMK-CHD-40",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

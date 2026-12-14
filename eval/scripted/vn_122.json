@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_122",
+  "audio": "audio/vn_122.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "confusable",
+  "split": "dev",
+  "retailer_id": "R-009",
+  "reference_transcript": "Neelam sabun do peti bhejo",
+  "expected": {
+    "action": "clarify",
+    "clarify_reason": "ambiguous_sku",
+    "candidate_skus": [
+      "SOP-NEM-75",
+      "SOP-SDL-75",
+      "SOP-LIM-75",
+      "SOP-ROS-75"
+    ]
+  }
+}

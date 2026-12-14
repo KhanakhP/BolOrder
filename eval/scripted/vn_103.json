@@ -1,0 +1,22 @@
+{
+  "note_id": "vn_103",
+  "audio": "audio/vn_103.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "clean_single",
+  "split": "test",
+  "retailer_id": "R-009",
+  "reference_transcript": "Rasoi Raja kitchen king sau gram, do darjan",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "SPC-KTK-100",
+        "qty": 2,
+        "unit": "dozen",
+        "mention": "Rasoi Raja kitchen king sau gram"
+      }
+    ]
+  }
+}

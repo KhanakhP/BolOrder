@@ -1,0 +1,31 @@
+{
+  "note_id": "vn_107",
+  "audio": "audio/vn_107.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "multi_item",
+  "split": "dev",
+  "retailer_id": "R-024",
+  "reference_transcript": "Do peti Chatpata bhujia 200 gram, ek peti moong dal 200 gram aur teen darjan Desi Swad mathri 40 gram",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "NMK-BHJ-200",
+        "qty": 2,
+        "unit": "case"
+      },
+      {
+        "sku": "NMK-MNG-200",
+        "qty": 1,
+        "unit": "case"
+      },
+      {
+        "sku": "NMK-MTH-40",
+        "qty": 3,
+        "unit": "dozen"
+      }
+    ]
+  }
+}

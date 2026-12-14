@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"मसाला महल हल्दी सौ ग्राम","qty":2,"spoken_unit":"दर्जन"},{"mention":"मिर्च सौ ग्राम","qty":2,"spoken_unit":"दर्जन"},{"mention":"धनिया सौ ग्राम","qty":1,"spoken_unit":"दर्जन"}],"question":null,"delivery_hint":null}

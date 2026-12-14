@@ -1,0 +1,31 @@
+{
+  "note_id": "vn_109",
+  "audio": "audio/vn_109.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "multi_item",
+  "split": "dev",
+  "retailer_id": "R-028",
+  "reference_transcript": "Masala Mahal haldi 100 gram do darjan, mirch 100 gram do darjan, dhaniya 100 gram ek darjan",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "SPC-HAL-100",
+        "qty": 2,
+        "unit": "dozen"
+      },
+      {
+        "sku": "SPC-MRC-100",
+        "qty": 2,
+        "unit": "dozen"
+      },
+      {
+        "sku": "SPC-DHN-100",
+        "qty": 1,
+        "unit": "dozen"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+{"sku":"SPC-JER-100","unsure":false,"reason":"The mention specifies Masala Mahal Jeera Powder 100g, which matches SPC-JER-100."}

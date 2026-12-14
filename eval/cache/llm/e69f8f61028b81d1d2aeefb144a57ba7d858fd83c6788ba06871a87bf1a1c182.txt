@@ -1,0 +1,1 @@
+{"sku":null,"unsure":true,"reason":"The mention only says Suraj red‑packet chai but does not specify the flavour/type (Elaichi, Masala or Premium Dust) or the pack size (the candidates are 250 g packs while the request says kilo)."}

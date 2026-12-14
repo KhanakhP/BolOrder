@@ -1,0 +1,26 @@
+{
+  "note_id": "vn_151",
+  "audio": "audio/vn_151.ogg",
+  "speaker": "unrecorded",
+  "language": "gu",
+  "noise": "quiet",
+  "category": "over_credit",
+  "split": "dev",
+  "retailer_id": "R-018",
+  "reference_transcript": "Swarn groundnut oil 15 litre wala aath dabba aur Tilak cottonseed 15 litre das dabba",
+  "expected": {
+    "action": "owner_approval",
+    "lines": [
+      {
+        "sku": "OIL-GNT-15000",
+        "qty": 8,
+        "unit": "unit"
+      },
+      {
+        "sku": "OIL-CTS-15000",
+        "qty": 10,
+        "unit": "unit"
+      }
+    ]
+  }
+}

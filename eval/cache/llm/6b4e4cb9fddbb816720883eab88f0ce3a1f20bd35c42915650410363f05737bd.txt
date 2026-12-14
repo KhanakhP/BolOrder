@@ -1,0 +1,1 @@
+{"text":"Sorry, I could not understand that clearly. Please send your order again: product name, size and quantity."}

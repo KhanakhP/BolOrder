@@ -1,0 +1,20 @@
+{
+  "note_id": "vn_152",
+  "audio": "audio/vn_152.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "question",
+  "split": "dev",
+  "retailer_id": "R-024",
+  "reference_transcript": "Suraj premium aadha kilo pe abhi koi scheme chal rahi hai kya?",
+  "expected": {
+    "action": "answer_question",
+    "answer_must": [
+      "नहीं|nahi|nahin|no scheme|no active|not "
+    ],
+    "answer_must_not": [
+      "10 पर 1|10 खरीद|buy 10|10 kharid|10 lene"
+    ]
+  }
+}

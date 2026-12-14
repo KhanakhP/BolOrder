@@ -1,0 +1,1187 @@
+{
+  "note": "Before the 2026-12-10 matching fix: original transliteration, no sound-alike path; same tie-breaking, labels and cached extractions as matching_indic.json.",
+  "indic_dev": {
+    "n": 29,
+    "n_ambig": 3,
+    "top1": 0.896551724137931,
+    "in_top3": 1.0,
+    "sure_correct": 0.7586206896551724,
+    "sure_wrong": 0.034482758620689655,
+    "ask": 0.06896551724137931,
+    "ambig_wrongly_sure": 0.0,
+    "rows": [
+      {
+        "mention": "निम्बस ग्लूकोज़ बिस्किट सौ ग्राम",
+        "gold": "BIS-GLU-100",
+        "decision": "ask",
+        "top": "BIS-GLU-100",
+        "score": 0.8447,
+        "in_top3": true
+      },
+      {
+        "mention": "निम्बस कोकोनट चार सौ ग्राम",
+        "gold": "BIS-CNT-400",
+        "decision": "sure",
+        "top": "BIS-CNT-400",
+        "score": 0.9237,
+        "in_top3": true
+      },
+      {
+        "mention": "क्रिस्पो चॉकलेट चार सौ ग्राम",
+        "gold": "BIS-CHC-400",
+        "decision": "sure",
+        "top": "BIS-CHC-400",
+        "score": 0.8706,
+        "in_top3": true
+      },
+      {
+        "mention": "क्रिस्पो जीरा बिस्किट 400 ग्राम",
+        "gold": "BIS-JRA-400",
+        "decision": "sure",
+        "top": "BIS-BTR-400",
+        "score": 0.8655,
+        "in_top3": true
+      },
+      {
+        "mention": "तिलक सनफ्लावर ऑयल पाँच लीटर",
+        "gold": "OIL-SUN-5000",
+        "decision": "choose",
+        "top": "OIL-CTS-5000",
+        "score": 0.8955,
+        "in_top3": true
+      },
+      {
+        "mention": "स्वर्ण ग्राउंडनट ऑयल पाँच लीटर",
+        "gold": "OIL-GNT-5000",
+        "decision": "sure",
+        "top": "OIL-GNT-5000",
+        "score": 0.9196,
+        "in_top3": true
+      },
+      {
+        "mention": "स्वर्ण कच्ची घानी सरसों तेल पाँच लीटर",
+        "gold": "OIL-MST-5000",
+        "decision": "sure",
+        "top": "OIL-MST-5000",
+        "score": 0.8864,
+        "in_top3": true
+      },
+      {
+        "mention": "चमक लिक्विड एक लीटर",
+        "gold": "DET-CLQ-1000",
+        "decision": "sure",
+        "top": "DET-CLQ-1000",
+        "score": 0.975,
+        "in_top3": true
+      },
+      {
+        "mention": "सफेदी पाउडर दो किलो",
+        "gold": "DET-PWD-2000",
+        "decision": "sure",
+        "top": "DET-PWD-2000",
+        "score": 0.8957,
+        "in_top3": true
+      },
+      {
+        "mention": "सफेदी साबुन बार 250 ग्राम",
+        "gold": "DET-BAR-250",
+        "decision": "sure",
+        "top": "DET-BAR-250",
+        "score": 0.96,
+        "in_top3": true
+      },
+      {
+        "mention": "पहाड़ी गोल्ड लीफ चाय आधा किलो",
+        "gold": "TEA-GLD-500",
+        "decision": "sure",
+        "top": "TEA-GLD-500",
+        "score": 0.9392,
+        "in_top3": true
+      },
+      {
+        "mention": "सूरज प्रीमियम डस्ट ढाई सौ ग्राम",
+        "gold": "TEA-PRM-250",
+        "decision": "sure",
+        "top": "TEA-PRM-250",
+        "score": 0.9862,
+        "in_top3": true
+      },
+      {
+        "mention": "सूरज मसाला चाय सौ ग्राम",
+        "gold": "TEA-MSL-100",
+        "decision": "sure",
+        "top": "TEA-MSL-100",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "चटपटा आलू सेव चार सौ ग्राम",
+        "gold": "NMK-ALS-400",
+        "decision": "sure",
+        "top": "NMK-ALS-400",
+        "score": 0.9955,
+        "in_top3": true
+      },
+      {
+        "mention": "देसी स्वाद नवरतन चार सौ ग्राम",
+        "gold": "NMK-NVR-400",
+        "decision": "sure",
+        "top": "NMK-NVR-400",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "देसी स्वाद मठरी दो सौ ग्राम",
+        "gold": "NMK-MTH-200",
+        "decision": "sure",
+        "top": "NMK-MTH-200",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "नीलम लाइम सोप पचहत्तर ग्राम",
+        "gold": "SOP-LIM-75",
+        "decision": "choose",
+        "top": "SOP-LIM-75",
+        "score": 0.8864,
+        "in_top3": true
+      },
+      {
+        "mention": "केसर ग्लो एलोवेरा 75 ग्राम",
+        "gold": "SOP-ALO-75",
+        "decision": "sure",
+        "top": "SOP-ALO-75",
+        "score": 0.9988,
+        "in_top3": true
+      },
+      {
+        "mention": "मसाला महल गरम मसाला पचास ग्राम",
+        "gold": "SPC-GRM-50",
+        "decision": "sure",
+        "top": "SPC-GRM-50",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "मसाला महल धनिया पाउडर दो सौ ग्राम",
+        "gold": "SPC-DHN-200",
+        "decision": "sure",
+        "top": "SPC-DHN-200",
+        "score": 0.9938,
+        "in_top3": true
+      },
+      {
+        "mention": "रसोई राजा लाल मिर्च 100 ग्राम",
+        "gold": "SPC-RMR-100",
+        "decision": "sure",
+        "top": "SPC-RMR-100",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "खेत फ्रेश सूजी आधा किलो",
+        "gold": "STP-SJI-500",
+        "decision": "choose",
+        "top": "STP-PHA-500",
+        "score": 0.98,
+        "in_top3": true
+      },
+      {
+        "mention": "खेत फ्रेश बेसन एक किलो",
+        "gold": "STP-BSN-1000",
+        "decision": "sure",
+        "top": "STP-BSN-1000",
+        "score": 0.99,
+        "in_top3": true
+      },
+      {
+        "mention": "निम्बस ग्लूकोज़ बिस्किट",
+        "gold": "AMBIG",
+        "decision": "ask",
+        "top": "BIS-MAR-100",
+        "score": 0.7944,
+        "in_top3": false
+      },
+      {
+        "mention": "चमक पाउडर",
+        "gold": "AMBIG",
+        "decision": "choose",
+        "top": "DET-CPW-4000",
+        "score": 0.8615,
+        "in_top3": false
+      },
+      {
+        "mention": "भुजिया चार सौ ग्राम",
+        "gold": "AMBIG",
+        "decision": "choose",
+        "top": "NMK-BHJ-400",
+        "score": 0.9762,
+        "in_top3": false
+      },
+      {
+        "mention": "નિમ્બસ ગ્લુકોઝ બિસ્કિટ ૨૦૦ ગ્રામ",
+        "gold": "BIS-GLU-200",
+        "decision": "ask",
+        "top": "BIS-GLU-200",
+        "score": 0.8273,
+        "in_top3": true
+      },
+      {
+        "mention": "ચમક ડિટર્જન્ટ પાઉડર અડધો કિલો",
+        "gold": "DET-CPW-500",
+        "decision": "sure",
+        "top": "DET-CPW-500",
+        "score": 0.9192,
+        "in_top3": true
+      },
+      {
+        "mention": "ખેત ફ્રેશ બેસન અડધો કિલો",
+        "gold": "STP-BSN-500",
+        "decision": "sure",
+        "top": "STP-BSN-500",
+        "score": 0.9932,
+        "in_top3": true
+      },
+      {
+        "mention": "દેસી સ્વાદ ભુજિયા ૨૦૦ ગ્રામ",
+        "gold": "NMK-DBH-200",
+        "decision": "sure",
+        "top": "NMK-DBH-200",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "સ્વર્ણ સિંગતેલ ૧૫ લિટર",
+        "gold": "OIL-GNT-15000",
+        "decision": "choose",
+        "top": "OIL-GNT-15000",
+        "score": 0.8735,
+        "in_top3": true
+      },
+      {
+        "mention": "તિલક કપાસિયા તેલ પાંચ લિટર",
+        "gold": "OIL-CTS-5000",
+        "decision": "sure",
+        "top": "OIL-CTS-5000",
+        "score": 1.0,
+        "in_top3": true
+      }
+    ]
+  },
+  "indic_test": {
+    "n": 29,
+    "n_ambig": 3,
+    "top1": 0.7931034482758621,
+    "in_top3": 0.9310344827586207,
+    "sure_correct": 0.3103448275862069,
+    "sure_wrong": 0.034482758620689655,
+    "ask": 0.10344827586206896,
+    "ambig_wrongly_sure": 0.3333333333333333,
+    "rows": [
+      {
+        "mention": "निम्बस क्रीम ऑरेंज दो सौ ग्राम",
+        "gold": "BIS-CRO-200",
+        "decision": "choose",
+        "top": "BIS-CRO-200",
+        "score": 0.8641,
+        "in_top3": true
+      },
+      {
+        "mention": "क्रिस्पो बटर बिस्किट सौ ग्राम",
+        "gold": "BIS-BTR-100",
+        "decision": "choose",
+        "top": "BIS-BTR-100",
+        "score": 0.8633,
+        "in_top3": true
+      },
+      {
+        "mention": "क्रिस्पो मैरी लाइट दो सौ ग्राम",
+        "gold": "BIS-MRL-200",
+        "decision": "ask",
+        "top": "SPC-MRC-200",
+        "score": 0.7975,
+        "in_top3": false
+      },
+      {
+        "mention": "निम्बस मैरी 200 ग्राम",
+        "gold": "BIS-MAR-200",
+        "decision": "sure",
+        "top": "BIS-CNT-200",
+        "score": 0.9104,
+        "in_top3": false
+      },
+      {
+        "mention": "तिलक कॉटनसीड ऑयल एक लीटर",
+        "gold": "OIL-CTS-1000",
+        "decision": "choose",
+        "top": "OIL-CTS-1000",
+        "score": 0.9136,
+        "in_top3": true
+      },
+      {
+        "mention": "स्वर्ण मूंगफली तेल एक लीटर",
+        "gold": "OIL-GNT-1000",
+        "decision": "choose",
+        "top": "OIL-GNT-1000",
+        "score": 0.8864,
+        "in_top3": true
+      },
+      {
+        "mention": "स्वर्ण मस्टर्ड ऑयल एक लीटर",
+        "gold": "OIL-MST-1000",
+        "decision": "ask",
+        "top": "OIL-MST-1000",
+        "score": 0.82,
+        "in_top3": true
+      },
+      {
+        "mention": "चमक डिटर्जेंट पाउडर चार किलो",
+        "gold": "DET-CPW-4000",
+        "decision": "sure",
+        "top": "DET-CPW-4000",
+        "score": 0.9122,
+        "in_top3": true
+      },
+      {
+        "mention": "सफेदी बार डेढ़ सौ ग्राम",
+        "gold": "DET-BAR-150",
+        "decision": "sure",
+        "top": "DET-BAR-150",
+        "score": 0.9919,
+        "in_top3": true
+      },
+      {
+        "mention": "पहाड़ी ग्रीन टी सौ ग्राम",
+        "gold": "TEA-GRN-100",
+        "decision": "choose",
+        "top": "TEA-KDK-100",
+        "score": 0.97,
+        "in_top3": true
+      },
+      {
+        "mention": "पहाड़ी कड़क डस्ट एक किलो",
+        "gold": "TEA-KDK-1000",
+        "decision": "sure",
+        "top": "TEA-KDK-1000",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "सूरज इलायची चाय एक किलो",
+        "gold": "TEA-ELC-1000",
+        "decision": "choose",
+        "top": "TEA-ELC-1000",
+        "score": 0.9808,
+        "in_top3": true
+      },
+      {
+        "mention": "चटपटा मूंग दाल चालीस ग्राम",
+        "gold": "NMK-MNG-40",
+        "decision": "sure",
+        "top": "NMK-MNG-40",
+        "score": 0.9955,
+        "in_top3": true
+      },
+      {
+        "mention": "चटपटा मिक्सचर दो सौ ग्राम",
+        "gold": "NMK-MIX-200",
+        "decision": "choose",
+        "top": "NMK-MIX-200",
+        "score": 0.8749,
+        "in_top3": true
+      },
+      {
+        "mention": "देसी स्वाद मिक्सचर चालीस ग्राम",
+        "gold": "NMK-DMX-40",
+        "decision": "choose",
+        "top": "NMK-MTH-40",
+        "score": 0.9244,
+        "in_top3": true
+      },
+      {
+        "mention": "नीलम सैंडल साबुन सवा सौ ग्राम",
+        "gold": "SOP-SDL-125",
+        "decision": "choose",
+        "top": "SOP-SDL-125",
+        "score": 0.9071,
+        "in_top3": true
+      },
+      {
+        "mention": "नीलम रोज़ साबुन 125 ग्राम",
+        "gold": "SOP-ROS-125",
+        "decision": "choose",
+        "top": "SOP-ROS-125",
+        "score": 0.8833,
+        "in_top3": true
+      },
+      {
+        "mention": "केसर ग्लो मिल्क साबुन 125 ग्राम",
+        "gold": "SOP-MLK-125",
+        "decision": "sure",
+        "top": "SOP-MLK-125",
+        "score": 0.9605,
+        "in_top3": true
+      },
+      {
+        "mention": "मसाला महल जीरा पाउडर 500 ग्राम",
+        "gold": "SPC-JER-500",
+        "decision": "choose",
+        "top": "SPC-JER-500",
+        "score": 0.9911,
+        "in_top3": true
+      },
+      {
+        "mention": "रसोई राजा किचन किंग पचास ग्राम",
+        "gold": "SPC-KTK-50",
+        "decision": "sure",
+        "top": "SPC-KTK-50",
+        "score": 0.9821,
+        "in_top3": true
+      },
+      {
+        "mention": "खेत फ्रेश बासमती चावल पाँच किलो",
+        "gold": "STP-BSM-5000",
+        "decision": "choose",
+        "top": "STP-BSM-5000",
+        "score": 0.9197,
+        "in_top3": true
+      },
+      {
+        "mention": "खेत फ्रेश पोहा एक किलो",
+        "gold": "STP-PHA-1000",
+        "decision": "sure",
+        "top": "STP-PHA-1000",
+        "score": 0.9864,
+        "in_top3": true
+      },
+      {
+        "mention": "खेत फ्रेश आटा दस किलो",
+        "gold": "STP-ATA-10000",
+        "decision": "sure",
+        "top": "STP-ATA-10000",
+        "score": 0.9362,
+        "in_top3": true
+      },
+      {
+        "mention": "सनफ्लावर ऑयल",
+        "gold": "AMBIG",
+        "decision": "ask",
+        "top": "SOP-ALO-125",
+        "score": 0.35,
+        "in_top3": false
+      },
+      {
+        "mention": "हल्दी पाउडर सौ ग्राम",
+        "gold": "AMBIG",
+        "decision": "choose",
+        "top": "SPC-HAL-100",
+        "score": 0.9722,
+        "in_top3": false
+      },
+      {
+        "mention": "नीलम साबुन",
+        "gold": "AMBIG",
+        "decision": "sure",
+        "top": "SOP-NEM-125",
+        "score": 0.8786,
+        "in_top3": false
+      },
+      {
+        "mention": "તિલક સનફ્લાવર ઓઇલ એક લિટર",
+        "gold": "OIL-SUN-1000",
+        "decision": "choose",
+        "top": "OIL-CTS-1000",
+        "score": 0.9,
+        "in_top3": true
+      },
+      {
+        "mention": "પહાડી ગ્રીન ટી અઢીસો ગ્રામ",
+        "gold": "TEA-GRN-250",
+        "decision": "ask",
+        "top": "TEA-GRN-250",
+        "score": 0.8036,
+        "in_top3": true
+      },
+      {
+        "mention": "ક્રિસ્પો બટર બિસ્કિટ ૪૦૦ ગ્રામ",
+        "gold": "BIS-BTR-400",
+        "decision": "choose",
+        "top": "BIS-BTR-400",
+        "score": 0.8555,
+        "in_top3": true
+      },
+      {
+        "mention": "કેસર ગ્લો હળદર સાબુ ૭૫ ગ્રામ",
+        "gold": "SOP-HLD-75",
+        "decision": "choose",
+        "top": "SOP-ALO-75",
+        "score": 0.9037,
+        "in_top3": true
+      },
+      {
+        "mention": "સૂરજ ચા પ્રીમિયમ એક કિલો",
+        "gold": "TEA-PRM-1000",
+        "decision": "sure",
+        "top": "TEA-PRM-1000",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "મસાલા મહેલ ચા મસાલો ૧૦૦ ગ્રામ",
+        "gold": "SPC-CMS-100",
+        "decision": "choose",
+        "top": "SPC-CMS-100",
+        "score": 0.9881,
+        "in_top3": true
+      }
+    ]
+  },
+  "scripted_latin": {
+    "n": 54,
+    "n_ambig": 0,
+    "top1": 0.9814814814814815,
+    "in_top3": 1.0,
+    "sure_correct": 0.9444444444444444,
+    "sure_wrong": 0.0,
+    "ask": 0.0,
+    "ambig_wrongly_sure": null,
+    "rows": [
+      {
+        "mention": "Nimbus Marie sau gram wala",
+        "gold": "BIS-MAR-100",
+        "decision": "sure",
+        "top": "BIS-MAR-100",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Chamak liquid 1 litre",
+        "gold": "DET-CLQ-1000",
+        "decision": "sure",
+        "top": "DET-CLQ-1000",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Rasoi Raja kitchen king sau gram",
+        "gold": "SPC-KTK-100",
+        "decision": "sure",
+        "top": "SPC-KTK-100",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Khet Fresh atta paanch kilo wala",
+        "gold": "STP-ATA-5000",
+        "decision": "sure",
+        "top": "STP-ATA-5000",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Crispo butter biscuit 100 gram",
+        "gold": "BIS-BTR-100",
+        "decision": "sure",
+        "top": "BIS-BTR-100",
+        "score": 0.9955,
+        "in_top3": true
+      },
+      {
+        "mention": "Tilak sunflower oil ek litre ki",
+        "gold": "OIL-SUN-1000",
+        "decision": "sure",
+        "top": "OIL-SUN-1000",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Chatpata bhujia 200 gram",
+        "gold": "NMK-BHJ-200",
+        "decision": "sure",
+        "top": "NMK-BHJ-200",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "moong dal 200 gram",
+        "gold": "NMK-MNG-200",
+        "decision": "sure",
+        "top": "NMK-MNG-200",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Desi Swad mathri 40 gram",
+        "gold": "NMK-MTH-40",
+        "decision": "sure",
+        "top": "NMK-MTH-40",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Safedi powder 1 kg",
+        "gold": "DET-PWD-1000",
+        "decision": "sure",
+        "top": "DET-PWD-1000",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Safedi bar 150 gram",
+        "gold": "DET-BAR-150",
+        "decision": "sure",
+        "top": "DET-BAR-150",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Chamak powder 500 gram",
+        "gold": "DET-CPW-500",
+        "decision": "sure",
+        "top": "DET-CPW-500",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Masala Mahal haldi 100 gram",
+        "gold": "SPC-HAL-100",
+        "decision": "sure",
+        "top": "SPC-HAL-100",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "mirch 100 gram",
+        "gold": "SPC-MRC-100",
+        "decision": "choose",
+        "top": "SPC-MRC-100",
+        "score": 0.99,
+        "in_top3": true
+      },
+      {
+        "mention": "dhaniya 100 gram",
+        "gold": "SPC-DHN-100",
+        "decision": "choose",
+        "top": "SPC-DHN-100",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Nimbus glucose 200 gram",
+        "gold": "BIS-GLU-200",
+        "decision": "sure",
+        "top": "BIS-GLU-200",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Nimbus coconut 100 gram",
+        "gold": "BIS-CNT-100",
+        "decision": "sure",
+        "top": "BIS-CNT-100",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Crispo jeera 200 gram",
+        "gold": "BIS-JRA-200",
+        "decision": "sure",
+        "top": "BIS-JRA-200",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Khet Fresh basmati 5 kg",
+        "gold": "STP-BSM-5000",
+        "decision": "sure",
+        "top": "STP-BSM-5000",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "poha 500 gram",
+        "gold": "STP-PHA-500",
+        "decision": "sure",
+        "top": "STP-PHA-500",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "sooji 500 gram",
+        "gold": "STP-SJI-500",
+        "decision": "sure",
+        "top": "STP-SJI-500",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Kesar Glow haldi sabun 75 gram",
+        "gold": "SOP-HLD-75",
+        "decision": "sure",
+        "top": "SOP-HLD-75",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Neelam neem 125 gram",
+        "gold": "SOP-NEM-125",
+        "decision": "sure",
+        "top": "SOP-NEM-125",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Suraj masala chai 250 gram",
+        "gold": "TEA-MSL-250",
+        "decision": "sure",
+        "top": "TEA-MSL-250",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Suraj elaichi 500 gram",
+        "gold": "TEA-ELC-500",
+        "decision": "sure",
+        "top": "TEA-ELC-500",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Bhujia ke 10 wale packet, Chatpata wale",
+        "gold": "NMK-BHJ-40",
+        "decision": "sure",
+        "top": "NMK-BHJ-40",
+        "score": 0.93,
+        "in_top3": true
+      },
+      {
+        "mention": "Marie ke dus rupaye wale Nimbus",
+        "gold": "BIS-MAR-100",
+        "decision": "sure",
+        "top": "BIS-MAR-100",
+        "score": 0.98,
+        "in_top3": true
+      },
+      {
+        "mention": "big Chamak powder 4 kilo bag",
+        "gold": "DET-CPW-4000",
+        "decision": "sure",
+        "top": "DET-CPW-4000",
+        "score": 0.9929,
+        "in_top3": true
+      },
+      {
+        "mention": "Swarn ka 15 litre wala mungfali tel",
+        "gold": "OIL-GNT-15000",
+        "decision": "sure",
+        "top": "OIL-GNT-15000",
+        "score": 0.9549,
+        "in_top3": true
+      },
+      {
+        "mention": "Masala Mahal ka chai masala, chhota wala 50 gram",
+        "gold": "SPC-CMS-50",
+        "decision": "sure",
+        "top": "SPC-CMS-50",
+        "score": 0.9971,
+        "in_top3": true
+      },
+      {
+        "mention": "Desi Swad bhujia 400 gram",
+        "gold": "NMK-DBH-400",
+        "decision": "sure",
+        "top": "NMK-DBH-400",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Chatpata bhujia 400 gram",
+        "gold": "NMK-BHJ-400",
+        "decision": "sure",
+        "top": "NMK-BHJ-400",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Rasoi Raja mirch 200 gram",
+        "gold": "SPC-RMR-200",
+        "decision": "sure",
+        "top": "SPC-RMR-200",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Swarn rai nu tel paanch litre vadu",
+        "gold": "OIL-MST-5000",
+        "decision": "choose",
+        "top": "OIL-GNT-5000",
+        "score": 0.9,
+        "in_top3": true
+      },
+      {
+        "mention": "Nimbus Marie so gram",
+        "gold": "BIS-MAR-100",
+        "decision": "sure",
+        "top": "BIS-MAR-100",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Tilak kapasiya tel 15 litre",
+        "gold": "OIL-CTS-15000",
+        "decision": "sure",
+        "top": "OIL-CTS-15000",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "સૂરજ મસાલા ચા અડધો કિલો",
+        "gold": "TEA-MSL-500",
+        "decision": "sure",
+        "top": "TEA-MSL-500",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Pahadi gold leaf chaa 250 gram",
+        "gold": "TEA-GLD-250",
+        "decision": "sure",
+        "top": "TEA-GLD-250",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Khet Fresh besan ek kilo vadu",
+        "gold": "STP-BSN-1000",
+        "decision": "sure",
+        "top": "STP-BSN-1000",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "basmati chokha ek kilo",
+        "gold": "STP-BSM-1000",
+        "decision": "sure",
+        "top": "STP-BSM-1000",
+        "score": 0.95,
+        "in_top3": true
+      },
+      {
+        "mention": "ચમક લિક્વિડ ૫૦૦ એમએલ",
+        "gold": "DET-CLQ-500",
+        "decision": "sure",
+        "top": "DET-CLQ-500",
+        "score": 0.9868,
+        "in_top3": true
+      },
+      {
+        "mention": "Pahadi kadak dust 1 kg wala",
+        "gold": "TEA-KDK-1000",
+        "decision": "sure",
+        "top": "TEA-KDK-1000",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Pahadi green tea 100 gram",
+        "gold": "TEA-GRN-100",
+        "decision": "sure",
+        "top": "TEA-GRN-100",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Chatpata mixture 400 gram",
+        "gold": "NMK-MIX-400",
+        "decision": "sure",
+        "top": "NMK-MIX-400",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Desi Swad mixture 200 gram",
+        "gold": "NMK-DMX-200",
+        "decision": "sure",
+        "top": "NMK-DMX-200",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "रसोई राजा धनिया पाउडर 100 ग्राम",
+        "gold": "SPC-RDN-100",
+        "decision": "sure",
+        "top": "SPC-RDN-100",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "रसोई राजा हल्दी 100 ग्राम",
+        "gold": "SPC-RHL-100",
+        "decision": "sure",
+        "top": "SPC-RHL-100",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Safedi bar 250 gram",
+        "gold": "DET-BAR-250",
+        "decision": "sure",
+        "top": "DET-BAR-250",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Swarn groundnut oil 5 litre",
+        "gold": "OIL-GNT-5000",
+        "decision": "sure",
+        "top": "OIL-GNT-5000",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Glucose biscuit Nimbus wala 400 gram",
+        "gold": "BIS-GLU-400",
+        "decision": "sure",
+        "top": "BIS-GLU-400",
+        "score": 0.9735,
+        "in_top3": true
+      },
+      {
+        "mention": "Nimbus Marie sau gram",
+        "gold": "BIS-MAR-100",
+        "decision": "sure",
+        "top": "BIS-MAR-100",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Masala Mahal jeera powder 100 gram",
+        "gold": "SPC-JER-100",
+        "decision": "sure",
+        "top": "SPC-JER-100",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Crispo chocolate 400 gram",
+        "gold": "BIS-CHC-400",
+        "decision": "sure",
+        "top": "BIS-CHC-400",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "Nimbus cream orange 200 gram",
+        "gold": "BIS-CRO-200",
+        "decision": "sure",
+        "top": "BIS-CRO-200",
+        "score": 1.0,
+        "in_top3": true
+      }
+    ]
+  },
+  "voice_hindi": {
+    "n": 24,
+    "n_ambig": 0,
+    "top1": 0.7083333333333334,
+    "in_top3": 0.7916666666666666,
+    "sure_correct": 0.4166666666666667,
+    "sure_wrong": 0.0,
+    "ask": 0.20833333333333334,
+    "ambig_wrongly_sure": null,
+    "rows": [
+      {
+        "mention": "निम्बस मेरी सौ ग्राम वाला",
+        "gold": "BIS-MAR-100",
+        "decision": "ask",
+        "top": "SPC-CMS-100",
+        "score": 0.8493,
+        "in_top3": false
+      },
+      {
+        "mention": "रसोई राजा किचन किंग सौ ग्राम",
+        "gold": "SPC-KTK-100",
+        "decision": "sure",
+        "top": "SPC-KTK-100",
+        "score": 0.9845,
+        "in_top3": true
+      },
+      {
+        "mention": "खेत फ्रेश आटा पाँच किलो वाला",
+        "gold": "STP-ATA-5000",
+        "decision": "choose",
+        "top": "STP-ATA-5000",
+        "score": 0.9,
+        "in_top3": true
+      },
+      {
+        "mention": "तिलक सनफ्लावर ऑयल एक लीटर",
+        "gold": "OIL-SUN-1000",
+        "decision": "choose",
+        "top": "OIL-CTS-1000",
+        "score": 0.8955,
+        "in_top3": true
+      },
+      {
+        "mention": "चटपटा भुजिया दो सौ ग्राम",
+        "gold": "NMK-BHJ-200",
+        "decision": "sure",
+        "top": "NMK-BHJ-200",
+        "score": 0.993,
+        "in_top3": true
+      },
+      {
+        "mention": "मूँग दाल दो सौ ग्राम",
+        "gold": "NMK-MNG-200",
+        "decision": "sure",
+        "top": "NMK-MNG-200",
+        "score": 0.9833,
+        "in_top3": true
+      },
+      {
+        "mention": "देसी स्वाद मठरी चालीस ग्राम",
+        "gold": "NMK-MTH-40",
+        "decision": "sure",
+        "top": "NMK-MTH-40",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "मसाला महल हल्दी सौ ग्राम",
+        "gold": "SPC-HAL-100",
+        "decision": "sure",
+        "top": "SPC-HAL-100",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "मिर्च सौ ग्राम",
+        "gold": "SPC-MRC-100",
+        "decision": "choose",
+        "top": "SPC-MRC-100",
+        "score": 0.99,
+        "in_top3": true
+      },
+      {
+        "mention": "धनिया सौ ग्राम",
+        "gold": "SPC-DHN-100",
+        "decision": "choose",
+        "top": "SPC-DHN-100",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "निम्बस ग्लूकोज़ दो सौ ग्राम",
+        "gold": "BIS-GLU-200",
+        "decision": "ask",
+        "top": "BIS-CNT-200",
+        "score": 0.8329,
+        "in_top3": false
+      },
+      {
+        "mention": "निम्बस कोकोनट सौ ग्राम",
+        "gold": "BIS-CNT-100",
+        "decision": "choose",
+        "top": "BIS-CNT-100",
+        "score": 0.9134,
+        "in_top3": true
+      },
+      {
+        "mention": "क्रिस्पो जीरा दो सौ ग्राम",
+        "gold": "BIS-JRA-200",
+        "decision": "ask",
+        "top": "SPC-RHL-200",
+        "score": 0.8239,
+        "in_top3": false
+      },
+      {
+        "mention": "केसर ग्ो हल्दी साबुन पचहत्तर ग्राम",
+        "gold": "SOP-HLD-75",
+        "decision": "sure",
+        "top": "SOP-HLD-75",
+        "score": 0.9808,
+        "in_top3": true
+      },
+      {
+        "mention": "नीलम नीम एक सौ पचीस ग्राम",
+        "gold": "SOP-NEM-125",
+        "decision": "ask",
+        "top": "TEA-GLD-1000",
+        "score": 0.35,
+        "in_top3": false
+      },
+      {
+        "mention": "भुजिया के दस वाले पैकेट चटपटा वाले",
+        "gold": "NMK-BHJ-40",
+        "decision": "ask",
+        "top": "NMK-BHJ-40",
+        "score": 0.8155,
+        "in_top3": true
+      },
+      {
+        "mention": "मेरी के दस रुपये वाले निम्बस",
+        "gold": "BIS-MAR-100",
+        "decision": "choose",
+        "top": "BIS-MAR-100",
+        "score": 0.9107,
+        "in_top3": true
+      },
+      {
+        "mention": "स्वर्ण का पंद्रह लीटर वाला मूँगफली तेल",
+        "gold": "OIL-GNT-15000",
+        "decision": "choose",
+        "top": "OIL-CTS-15000",
+        "score": 0.8765,
+        "in_top3": true
+      },
+      {
+        "mention": "मिसा महल का चाय मसाला छोटा वाला पचास ग्राम",
+        "gold": "SPC-CMS-50",
+        "decision": "sure",
+        "top": "SPC-CMS-50",
+        "score": 0.9992,
+        "in_top3": true
+      },
+      {
+        "mention": "देसी स्वाद भुजिया चार सौ ग्राम",
+        "gold": "NMK-DBH-400",
+        "decision": "sure",
+        "top": "NMK-DBH-400",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "चटपटा भुजिया चार सौ ग्राम",
+        "gold": "NMK-BHJ-400",
+        "decision": "sure",
+        "top": "NMK-BHJ-400",
+        "score": 0.9737,
+        "in_top3": true
+      },
+      {
+        "mention": "रसोई राजा मिर्च दो सौ ग्राम",
+        "gold": "SPC-RMR-200",
+        "decision": "sure",
+        "top": "SPC-RMR-200",
+        "score": 1.0,
+        "in_top3": true
+      },
+      {
+        "mention": "निम्बस मेरी सौ ग्राम",
+        "gold": "BIS-MAR-100",
+        "decision": "choose",
+        "top": "BIS-CRO-100",
+        "score": 0.9128,
+        "in_top3": false
+      },
+      {
+        "mention": "मसाला महल जीरा पाउडर सौ ग्राम",
+        "gold": "SPC-JER-100",
+        "decision": "choose",
+        "top": "SPC-JER-100",
+        "score": 0.9424,
+        "in_top3": true
+      }
+    ]
+  }
+}

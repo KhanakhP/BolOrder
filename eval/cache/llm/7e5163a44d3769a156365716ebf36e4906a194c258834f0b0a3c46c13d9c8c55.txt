@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"निम्बस मेरी सौ ग्राम वाला","qty":3,"spoken_unit":"पेटें"}],"question":null,"delivery_hint":null}

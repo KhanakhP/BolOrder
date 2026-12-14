@@ -1,0 +1,27 @@
+{
+  "note_id": "vn_148",
+  "audio": "audio/vn_148.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "short_stock",
+  "split": "test",
+  "retailer_id": "R-028",
+  "reference_transcript": "Masala Mahal garam masala 100 gram ek peti aur haldi 50 gram ek peti",
+  "expected": {
+    "action": "clarify",
+    "clarify_reason": "short_stock",
+    "lines": [
+      {
+        "sku": "SPC-GRM-100",
+        "qty": 1,
+        "unit": "case"
+      },
+      {
+        "sku": "SPC-HAL-50",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

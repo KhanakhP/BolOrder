@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_118",
+  "audio": "audio/vn_118.ogg",
+  "speaker": "unrecorded",
+  "language": "en",
+  "noise": "quiet",
+  "category": "aliases",
+  "split": "dev",
+  "retailer_id": "R-013",
+  "reference_transcript": "1 case of the big Chamak powder, the 4 kilo bag",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "DET-CPW-4000",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"Marie ke dus rupaye wale Nimbus","qty":4,"spoken_unit":"darjan"}],"question":null,"delivery_hint":null}

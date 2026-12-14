@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_149",
+  "audio": "audio/vn_149.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "over_credit",
+  "split": "dev",
+  "retailer_id": "R-001",
+  "reference_transcript": "Suraj premium kadak ek kilo wala, chaar peti",
+  "expected": {
+    "action": "owner_approval",
+    "lines": [
+      {
+        "sku": "TEA-PRM-1000",
+        "qty": 4,
+        "unit": "case"
+      }
+    ]
+  }
+}

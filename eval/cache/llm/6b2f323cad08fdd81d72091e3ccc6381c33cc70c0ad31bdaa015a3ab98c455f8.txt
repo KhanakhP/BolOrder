@@ -1,0 +1,1 @@
+{"sku":"TEA-MSL-500","unsure":false,"reason":"Mention specifies half a kilo (500g) of Suraj Masala Chai"}

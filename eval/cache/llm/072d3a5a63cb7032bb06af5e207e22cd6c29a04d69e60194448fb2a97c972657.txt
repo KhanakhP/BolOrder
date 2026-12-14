@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"Masala Mahal garam masala 100 gram","qty":1,"spoken_unit":"peti"},{"mention":"haldi 50 gram","qty":1,"spoken_unit":"peti"}],"question":null,"delivery_hint":null}

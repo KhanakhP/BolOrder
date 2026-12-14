@@ -1,0 +1,7 @@
+scheme_id,applies_to,type,params,valid_from,valid_to,tiers
+SCH-01,TEA-PRM-500,buy_x_get_y,"{""buy"": 10, ""free"": 1}",2026-12-01,2026-12-31,A|B
+SCH-02,category:soap,pct_off,"{""pct"": 3}",2026-12-01,2026-12-31,A|B|C
+SCH-03,BIS-MAR-100,buy_x_get_y,"{""buy"": 48, ""free"": 4}",2026-12-01,2026-12-31,A|B|C
+SCH-04,category:spices,pct_off,"{""pct"": 2}",2026-12-01,2026-12-31,A
+SCH-05,OIL-GNT-15000,pct_off,"{""pct"": 5}",2026-10-10,2026-11-09,A|B|C
+SCH-06,DET-PWD-1000,buy_x_get_y,"{""buy"": 12, ""free"": 1}",2026-12-01,2026-12-31,A|B|C

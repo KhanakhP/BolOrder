@@ -1,0 +1,46 @@
+{
+  "note_id": "vn_144",
+  "audio": "audio/vn_144.ogg",
+  "speaker": "unrecorded",
+  "language": "gu",
+  "noise": "quiet",
+  "category": "reorder",
+  "split": "dev",
+  "retailer_id": "R-018",
+  "reference_transcript": "Gaya vakhat jevu j order mokli do",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "DET-CLQ-1000",
+        "qty": 24,
+        "unit": "unit"
+      },
+      {
+        "sku": "BIS-GLU-100",
+        "qty": 48,
+        "unit": "unit"
+      },
+      {
+        "sku": "NMK-DBH-40",
+        "qty": 120,
+        "unit": "unit"
+      },
+      {
+        "sku": "NMK-MIX-200",
+        "qty": 24,
+        "unit": "unit"
+      },
+      {
+        "sku": "TEA-GRN-1000",
+        "qty": 36,
+        "unit": "unit"
+      },
+      {
+        "sku": "STP-ATA-10000",
+        "qty": 2,
+        "unit": "unit"
+      }
+    ]
+  }
+}

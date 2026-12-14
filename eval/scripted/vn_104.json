@@ -1,0 +1,22 @@
+{
+  "note_id": "vn_104",
+  "audio": "audio/vn_104.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "clean_single",
+  "split": "dev",
+  "retailer_id": "R-028",
+  "reference_transcript": "Khet Fresh atta paanch kilo wala, das packet",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "STP-ATA-5000",
+        "qty": 10,
+        "unit": "unit",
+        "mention": "Khet Fresh atta paanch kilo wala"
+      }
+    ]
+  }
+}

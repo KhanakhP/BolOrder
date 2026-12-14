@@ -1,0 +1,26 @@
+{
+  "note_id": "vn_134",
+  "audio": "audio/vn_134.ogg",
+  "speaker": "unrecorded",
+  "language": "hi-en",
+  "noise": "quiet",
+  "category": "mixed_language",
+  "split": "dev",
+  "retailer_id": "R-016",
+  "reference_transcript": "Hello sir, Pahadi kadak dust 1 kg wala 1 case and Pahadi green tea 100 gram 2 dozen please",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "TEA-KDK-1000",
+        "qty": 1,
+        "unit": "case"
+      },
+      {
+        "sku": "TEA-GRN-100",
+        "qty": 2,
+        "unit": "dozen"
+      }
+    ]
+  }
+}

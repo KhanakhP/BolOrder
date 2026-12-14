@@ -1,0 +1,17 @@
+{
+  "note_id": "vn_157",
+  "audio": "audio/vn_157.ogg",
+  "speaker": "unrecorded",
+  "language": "gu",
+  "noise": "quiet",
+  "category": "question",
+  "split": "test",
+  "retailer_id": "R-007",
+  "reference_transcript": "Safedi powder ek kilo par koi scheme chhe?",
+  "expected": {
+    "action": "answer_question",
+    "answer_must": [
+      "12|૧૨|१२"
+    ]
+  }
+}

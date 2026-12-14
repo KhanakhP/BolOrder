@@ -1,0 +1,18 @@
+{
+  "note_id": "vn_155",
+  "audio": "audio/vn_155.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "question",
+  "split": "dev",
+  "retailer_id": "R-024",
+  "reference_transcript": "Nimbus Marie sau gram pe koi scheme hai kya?",
+  "expected": {
+    "action": "answer_question",
+    "answer_must": [
+      "48|४८",
+      "free|फ्री|मुफ्त|मुफ़्त|muft"
+    ]
+  }
+}

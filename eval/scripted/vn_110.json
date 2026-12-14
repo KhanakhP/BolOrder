@@ -1,0 +1,31 @@
+{
+  "note_id": "vn_110",
+  "audio": "audio/vn_110.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "multi_item",
+  "split": "dev",
+  "retailer_id": "R-009",
+  "reference_transcript": "Nimbus glucose 200 gram ek peti, Nimbus coconut 100 gram ek peti, aur Crispo jeera 200 gram ek peti",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "BIS-GLU-200",
+        "qty": 1,
+        "unit": "case"
+      },
+      {
+        "sku": "BIS-CNT-100",
+        "qty": 1,
+        "unit": "case"
+      },
+      {
+        "sku": "BIS-JRA-200",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

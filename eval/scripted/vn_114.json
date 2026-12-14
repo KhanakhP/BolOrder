@@ -1,0 +1,26 @@
+{
+  "note_id": "vn_114",
+  "audio": "audio/vn_114.ogg",
+  "speaker": "unrecorded",
+  "language": "en",
+  "noise": "quiet",
+  "category": "multi_item",
+  "split": "test",
+  "retailer_id": "R-016",
+  "reference_transcript": "2 cases Suraj masala chai 250 gram and 1 case Suraj elaichi 500 gram",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "TEA-MSL-250",
+        "qty": 2,
+        "unit": "case"
+      },
+      {
+        "sku": "TEA-ELC-500",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

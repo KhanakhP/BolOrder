@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_120",
+  "audio": "audio/vn_120.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "aliases",
+  "split": "test",
+  "retailer_id": "R-009",
+  "reference_transcript": "Masala Mahal ka chai masala, chhota wala 50 gram, do darjan",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "SPC-CMS-50",
+        "qty": 2,
+        "unit": "dozen"
+      }
+    ]
+  }
+}

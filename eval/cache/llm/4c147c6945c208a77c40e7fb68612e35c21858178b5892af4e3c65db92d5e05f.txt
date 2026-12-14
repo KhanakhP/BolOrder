@@ -1,0 +1,1 @@
+{"sku":"SPC-RHL-100","unsure":false,"reason":"The mention specifies Rasoi Raja Haldi 100 gram, which matches candidate SPC-RHL-100 exactly."}

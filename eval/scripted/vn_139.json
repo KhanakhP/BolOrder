@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_139",
+  "audio": "audio/vn_139.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "correction",
+  "split": "test",
+  "retailer_id": "R-024",
+  "reference_transcript": "Teen peti Nimbus Marie sau gram... nahi nahi, do peti hi bhejna",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "BIS-MAR-100",
+        "qty": 2,
+        "unit": "case"
+      }
+    ]
+  }
+}

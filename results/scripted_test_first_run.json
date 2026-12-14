@@ -1,0 +1,473 @@
+{
+ "split": "test",
+ "text": "reference",
+ "runs": [
+  {
+   "match_min_score": "default",
+   "metrics": {
+    "notes": 18,
+    "action_accuracy": 0.8888888888888888,
+    "line_precision": 1.0,
+    "line_recall": 0.9333333333333333,
+    "exact_order_match": 0.8571428571428571,
+    "false_confirm_rate": 0.0,
+    "unnecessary_clarification_rate": 0.14285714285714285,
+    "median_seconds": 5.7526863560000265,
+    "answer_accuracy": null
+   },
+   "notes": [
+    {
+     "note_id": "vn_103",
+     "category": "clean_single",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "SPC-KTK-100",
+       24
+      ]
+     ],
+     "observed_lines": [
+      [
+       "SPC-KTK-100",
+       24
+      ]
+     ],
+     "seconds": 4.66288128799988,
+     "llm_calls": 2
+    },
+    {
+     "note_id": "vn_106",
+     "category": "clean_single",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "OIL-SUN-1000",
+       12
+      ]
+     ],
+     "observed_lines": [
+      [
+       "OIL-SUN-1000",
+       12
+      ]
+     ],
+     "seconds": 1.6951023110000278,
+     "llm_calls": 2
+    },
+    {
+     "note_id": "vn_108",
+     "category": "multi_item",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "DET-BAR-150",
+       96
+      ],
+      [
+       "DET-CPW-500",
+       24
+      ],
+      [
+       "DET-PWD-1000",
+       12
+      ]
+     ],
+     "observed_lines": [
+      [
+       "DET-BAR-150",
+       96
+      ],
+      [
+       "DET-CPW-500",
+       24
+      ],
+      [
+       "DET-PWD-1000",
+       12
+      ]
+     ],
+     "seconds": 1.9342911419998927,
+     "llm_calls": 2
+    },
+    {
+     "note_id": "vn_111",
+     "category": "multi_item",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "STP-BSM-5000",
+       10
+      ],
+      [
+       "STP-PHA-500",
+       20
+      ],
+      [
+       "STP-SJI-500",
+       20
+      ]
+     ],
+     "observed_lines": [
+      [
+       "STP-BSM-5000",
+       10
+      ],
+      [
+       "STP-PHA-500",
+       20
+      ],
+      [
+       "STP-SJI-500",
+       20
+      ]
+     ],
+     "seconds": 2.401140135999867,
+     "llm_calls": 2
+    },
+    {
+     "note_id": "vn_114",
+     "category": "multi_item",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "TEA-ELC-500",
+       24
+      ],
+      [
+       "TEA-MSL-250",
+       48
+      ]
+     ],
+     "observed_lines": [
+      [
+       "TEA-ELC-500",
+       24
+      ],
+      [
+       "TEA-MSL-250",
+       48
+      ]
+     ],
+     "seconds": 2.8071524940000927,
+     "llm_calls": 3
+    },
+    {
+     "note_id": "vn_117",
+     "category": "aliases",
+     "expected_action": "clarify",
+     "observed_action": "clarify",
+     "expected_lines": [],
+     "observed_lines": [],
+     "seconds": 3.768129305000002,
+     "llm_calls": 3
+    },
+    {
+     "note_id": "vn_120",
+     "category": "aliases",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "SPC-CMS-50",
+       24
+      ]
+     ],
+     "observed_lines": [
+      [
+       "SPC-CMS-50",
+       24
+      ]
+     ],
+     "seconds": 5.275701067999989,
+     "llm_calls": 2
+    },
+    {
+     "note_id": "vn_124",
+     "category": "confusable",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "NMK-BHJ-400",
+       12
+      ],
+      [
+       "NMK-DBH-400",
+       12
+      ]
+     ],
+     "observed_lines": [
+      [
+       "NMK-BHJ-400",
+       12
+      ],
+      [
+       "NMK-DBH-400",
+       12
+      ]
+     ],
+     "seconds": 13.694170525000118,
+     "llm_calls": 2
+    },
+    {
+     "note_id": "vn_127",
+     "category": "gujarati",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "OIL-MST-5000",
+       8
+      ]
+     ],
+     "observed_lines": [
+      [
+       "OIL-MST-5000",
+       8
+      ]
+     ],
+     "seconds": 8.56558843300013,
+     "llm_calls": 3
+    },
+    {
+     "note_id": "vn_130",
+     "category": "gujarati",
+     "expected_action": "confirm",
+     "observed_action": "clarify",
+     "expected_lines": [
+      [
+       "TEA-MSL-500",
+       24
+      ]
+     ],
+     "observed_lines": [],
+     "seconds": 14.066186837000032,
+     "llm_calls": 3
+    },
+    {
+     "note_id": "vn_133",
+     "category": "gujarati",
+     "expected_action": "confirm",
+     "observed_action": "clarify",
+     "expected_lines": [
+      [
+       "DET-CLQ-500",
+       48
+      ]
+     ],
+     "observed_lines": [],
+     "seconds": 10.161876350000057,
+     "llm_calls": 3
+    },
+    {
+     "note_id": "vn_136",
+     "category": "mixed_language",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "SPC-RDN-100",
+       96
+      ],
+      [
+       "SPC-RHL-100",
+       48
+      ]
+     ],
+     "observed_lines": [
+      [
+       "SPC-RDN-100",
+       96
+      ],
+      [
+       "SPC-RHL-100",
+       48
+      ]
+     ],
+     "seconds": 20.13691096699995,
+     "llm_calls": 4
+    },
+    {
+     "note_id": "vn_139",
+     "category": "correction",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "BIS-MAR-100",
+       96
+      ]
+     ],
+     "observed_lines": [
+      [
+       "BIS-MAR-100",
+       96
+      ]
+     ],
+     "seconds": 6.1326704040000095,
+     "llm_calls": 2
+    },
+    {
+     "note_id": "vn_142",
+     "category": "correction",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "BIS-CRO-200",
+       48
+      ]
+     ],
+     "observed_lines": [
+      [
+       "BIS-CRO-200",
+       48
+      ]
+     ],
+     "seconds": 11.941805223000074,
+     "llm_calls": 2
+    },
+    {
+     "note_id": "vn_145",
+     "category": "reorder",
+     "expected_action": "confirm",
+     "observed_action": "confirm",
+     "expected_lines": [
+      [
+       "BIS-BTR-200",
+       24
+      ],
+      [
+       "BIS-CHC-400",
+       24
+      ],
+      [
+       "BIS-GLU-100",
+       96
+      ],
+      [
+       "NMK-ALS-40",
+       60
+      ],
+      [
+       "SOP-NEM-75",
+       144
+      ],
+      [
+       "SPC-GRM-500",
+       36
+      ],
+      [
+       "SPC-JER-100",
+       144
+      ]
+     ],
+     "observed_lines": [
+      [
+       "BIS-BTR-200",
+       24
+      ],
+      [
+       "BIS-CHC-400",
+       24
+      ],
+      [
+       "BIS-GLU-100",
+       96
+      ],
+      [
+       "NMK-ALS-40",
+       60
+      ],
+      [
+       "SOP-NEM-75",
+       144
+      ],
+      [
+       "SPC-GRM-500",
+       36
+      ],
+      [
+       "SPC-JER-100",
+       144
+      ]
+     ],
+     "seconds": 2.2476097389999268,
+     "llm_calls": 2
+    },
+    {
+     "note_id": "vn_148",
+     "category": "short_stock",
+     "expected_action": "clarify",
+     "observed_action": "clarify",
+     "expected_lines": [
+      [
+       "SPC-GRM-100",
+       48
+      ],
+      [
+       "SPC-HAL-50",
+       96
+      ]
+     ],
+     "observed_lines": [
+      [
+       "SPC-GRM-100",
+       48
+      ],
+      [
+       "SPC-HAL-50",
+       96
+      ]
+     ],
+     "seconds": 14.272314737999977,
+     "llm_calls": 3
+    },
+    {
+     "note_id": "vn_150",
+     "category": "over_credit",
+     "expected_action": "owner_approval",
+     "observed_action": "owner_approval",
+     "expected_lines": [
+      [
+       "TEA-KDK-500",
+       24
+      ]
+     ],
+     "observed_lines": [
+      [
+       "TEA-KDK-500",
+       24
+      ]
+     ],
+     "seconds": 5.372702308000044,
+     "llm_calls": 1
+    },
+    {
+     "note_id": "vn_153",
+     "category": "question",
+     "expected_action": "answer_question",
+     "observed_action": "answer_question",
+     "expected_lines": [],
+     "observed_lines": [],
+     "seconds": 6.482556335000027,
+     "llm_calls": 2
+    }
+   ],
+   "relabelled": "vn_117 relabelled 2026-12-10: 'laal packet chai' is shared by all Suraj Chai products, so asking is correct"
+  }
+ ],
+ "llm_usage": {
+  "calls": 43,
+  "cached": 1,
+  "prompt_tokens": 21989,
+  "completion_tokens": 11505,
+  "fallbacks": 0,
+  "rate_limit_waits": 21
+ }
+}

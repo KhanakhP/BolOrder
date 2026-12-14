@@ -1,0 +1,922 @@
+{
+  "split": "dev",
+  "text": "reference",
+  "runs": [
+    {
+      "match_min_score": "default",
+      "metrics": {
+        "notes": 36,
+        "action_accuracy": 1.0,
+        "line_precision": 1.0,
+        "line_recall": 1.0,
+        "exact_order_match": 1.0,
+        "false_confirm_rate": 0.0,
+        "unnecessary_clarification_rate": 0.0,
+        "median_seconds": 0.023773468499939554
+      },
+      "notes": [
+        {
+          "note_id": "vn_101",
+          "category": "clean_single",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "BIS-MAR-100",
+              144
+            ]
+          ],
+          "observed_lines": [
+            [
+              "BIS-MAR-100",
+              144
+            ]
+          ],
+          "seconds": 0.038412709999875005,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_102",
+          "category": "clean_single",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "DET-CLQ-1000",
+              24
+            ]
+          ],
+          "observed_lines": [
+            [
+              "DET-CLQ-1000",
+              24
+            ]
+          ],
+          "seconds": 0.0314929389999179,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_104",
+          "category": "clean_single",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "STP-ATA-5000",
+              10
+            ]
+          ],
+          "observed_lines": [
+            [
+              "STP-ATA-5000",
+              10
+            ]
+          ],
+          "seconds": 0.035422534999952404,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_105",
+          "category": "clean_single",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "BIS-BTR-100",
+              60
+            ]
+          ],
+          "observed_lines": [
+            [
+              "BIS-BTR-100",
+              60
+            ]
+          ],
+          "seconds": 0.026429384000039136,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_107",
+          "category": "multi_item",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "NMK-BHJ-200",
+              48
+            ],
+            [
+              "NMK-MNG-200",
+              24
+            ],
+            [
+              "NMK-MTH-40",
+              36
+            ]
+          ],
+          "observed_lines": [
+            [
+              "NMK-BHJ-200",
+              48
+            ],
+            [
+              "NMK-MNG-200",
+              24
+            ],
+            [
+              "NMK-MTH-40",
+              36
+            ]
+          ],
+          "seconds": 0.043886547999818504,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_109",
+          "category": "multi_item",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "SPC-DHN-100",
+              12
+            ],
+            [
+              "SPC-HAL-100",
+              24
+            ],
+            [
+              "SPC-MRC-100",
+              24
+            ]
+          ],
+          "observed_lines": [
+            [
+              "SPC-DHN-100",
+              12
+            ],
+            [
+              "SPC-HAL-100",
+              24
+            ],
+            [
+              "SPC-MRC-100",
+              24
+            ]
+          ],
+          "seconds": 5.440581169000097,
+          "llm_calls": 1
+        },
+        {
+          "note_id": "vn_110",
+          "category": "multi_item",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "BIS-CNT-100",
+              48
+            ],
+            [
+              "BIS-GLU-200",
+              24
+            ],
+            [
+              "BIS-JRA-200",
+              24
+            ]
+          ],
+          "observed_lines": [
+            [
+              "BIS-CNT-100",
+              48
+            ],
+            [
+              "BIS-GLU-200",
+              24
+            ],
+            [
+              "BIS-JRA-200",
+              24
+            ]
+          ],
+          "seconds": 0.04403912499992657,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_112",
+          "category": "multi_item",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "SOP-HLD-75",
+              144
+            ],
+            [
+              "SOP-NEM-125",
+              48
+            ]
+          ],
+          "observed_lines": [
+            [
+              "SOP-HLD-75",
+              144
+            ],
+            [
+              "SOP-NEM-125",
+              48
+            ]
+          ],
+          "seconds": 0.03741080600002533,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_113",
+          "category": "multi_item",
+          "expected_action": "clarify",
+          "observed_action": "clarify",
+          "expected_lines": [
+            [
+              "NMK-CHD-40",
+              60
+            ]
+          ],
+          "observed_lines": [
+            [
+              "NMK-CHD-40",
+              60
+            ]
+          ],
+          "seconds": 0.038069394000103784,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_115",
+          "category": "aliases",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "NMK-BHJ-40",
+              60
+            ]
+          ],
+          "observed_lines": [
+            [
+              "NMK-BHJ-40",
+              60
+            ]
+          ],
+          "seconds": 0.02158921700015526,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_116",
+          "category": "aliases",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "BIS-MAR-100",
+              48
+            ]
+          ],
+          "observed_lines": [
+            [
+              "BIS-MAR-100",
+              48
+            ]
+          ],
+          "seconds": 0.02218683000000965,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_118",
+          "category": "aliases",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "DET-CPW-4000",
+              4
+            ]
+          ],
+          "observed_lines": [
+            [
+              "DET-CPW-4000",
+              4
+            ]
+          ],
+          "seconds": 2.0551041720000285,
+          "llm_calls": 1
+        },
+        {
+          "note_id": "vn_119",
+          "category": "aliases",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "OIL-GNT-15000",
+              2
+            ]
+          ],
+          "observed_lines": [
+            [
+              "OIL-GNT-15000",
+              2
+            ]
+          ],
+          "seconds": 0.0268608649998896,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_121",
+          "category": "clean_single",
+          "expected_action": "clarify",
+          "observed_action": "clarify",
+          "expected_lines": [],
+          "observed_lines": [],
+          "seconds": 0.020348722000107955,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_122",
+          "category": "confusable",
+          "expected_action": "clarify",
+          "observed_action": "clarify",
+          "expected_lines": [],
+          "observed_lines": [],
+          "seconds": 0.021672546999980113,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_123",
+          "category": "confusable",
+          "expected_action": "clarify",
+          "observed_action": "clarify",
+          "expected_lines": [],
+          "observed_lines": [],
+          "seconds": 0.020743128999811233,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_125",
+          "category": "confusable",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "SPC-RMR-200",
+              24
+            ]
+          ],
+          "observed_lines": [
+            [
+              "SPC-RMR-200",
+              24
+            ]
+          ],
+          "seconds": 0.02247205399999075,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_126",
+          "category": "confusable",
+          "expected_action": "clarify",
+          "observed_action": "clarify",
+          "expected_lines": [],
+          "observed_lines": [],
+          "seconds": 0.019606459999977233,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_128",
+          "category": "gujarati",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "BIS-MAR-100",
+              144
+            ]
+          ],
+          "observed_lines": [
+            [
+              "BIS-MAR-100",
+              144
+            ]
+          ],
+          "seconds": 0.02336368900000707,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_129",
+          "category": "gujarati",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "OIL-CTS-15000",
+              2
+            ]
+          ],
+          "observed_lines": [
+            [
+              "OIL-CTS-15000",
+              2
+            ]
+          ],
+          "seconds": 0.022980171999961385,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_131",
+          "category": "gujarati",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "TEA-GLD-250",
+              48
+            ]
+          ],
+          "observed_lines": [
+            [
+              "TEA-GLD-250",
+              48
+            ]
+          ],
+          "seconds": 0.02236038399996687,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_132",
+          "category": "gujarati",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "STP-BSM-1000",
+              10
+            ],
+            [
+              "STP-BSN-1000",
+              10
+            ]
+          ],
+          "observed_lines": [
+            [
+              "STP-BSM-1000",
+              10
+            ],
+            [
+              "STP-BSN-1000",
+              10
+            ]
+          ],
+          "seconds": 0.03245716499986884,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_134",
+          "category": "mixed_language",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "TEA-GRN-100",
+              24
+            ],
+            [
+              "TEA-KDK-1000",
+              12
+            ]
+          ],
+          "observed_lines": [
+            [
+              "TEA-GRN-100",
+              24
+            ],
+            [
+              "TEA-KDK-1000",
+              12
+            ]
+          ],
+          "seconds": 0.03388653699994393,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_135",
+          "category": "mixed_language",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "NMK-DMX-200",
+              24
+            ],
+            [
+              "NMK-MIX-400",
+              12
+            ]
+          ],
+          "observed_lines": [
+            [
+              "NMK-DMX-200",
+              24
+            ],
+            [
+              "NMK-MIX-400",
+              12
+            ]
+          ],
+          "seconds": 0.0308868459999303,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_137",
+          "category": "mixed_language",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "DET-BAR-250",
+              108
+            ],
+            [
+              "OIL-GNT-5000",
+              4
+            ]
+          ],
+          "observed_lines": [
+            [
+              "DET-BAR-250",
+              108
+            ],
+            [
+              "OIL-GNT-5000",
+              4
+            ]
+          ],
+          "seconds": 0.037069181999868306,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_138",
+          "category": "mixed_language",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "BIS-GLU-400",
+              24
+            ]
+          ],
+          "observed_lines": [
+            [
+              "BIS-GLU-400",
+              24
+            ]
+          ],
+          "seconds": 0.02238627099995938,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_140",
+          "category": "correction",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "SPC-JER-100",
+              48
+            ]
+          ],
+          "observed_lines": [
+            [
+              "SPC-JER-100",
+              48
+            ]
+          ],
+          "seconds": 0.021760194000080446,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_141",
+          "category": "correction",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "BIS-CHC-400",
+              24
+            ]
+          ],
+          "observed_lines": [
+            [
+              "BIS-CHC-400",
+              24
+            ]
+          ],
+          "seconds": 0.021536089999926844,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_143",
+          "category": "reorder",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "DET-CLQ-1000",
+              36
+            ],
+            [
+              "NMK-MIX-400",
+              36
+            ],
+            [
+              "OIL-CTS-5000",
+              4
+            ],
+            [
+              "SOP-SDL-75",
+              144
+            ],
+            [
+              "SPC-RHL-100",
+              96
+            ],
+            [
+              "TEA-MSL-250",
+              72
+            ]
+          ],
+          "observed_lines": [
+            [
+              "DET-CLQ-1000",
+              36
+            ],
+            [
+              "NMK-MIX-400",
+              36
+            ],
+            [
+              "OIL-CTS-5000",
+              4
+            ],
+            [
+              "SOP-SDL-75",
+              144
+            ],
+            [
+              "SPC-RHL-100",
+              96
+            ],
+            [
+              "TEA-MSL-250",
+              72
+            ]
+          ],
+          "seconds": 0.026289994999842747,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_144",
+          "category": "reorder",
+          "expected_action": "confirm",
+          "observed_action": "confirm",
+          "expected_lines": [
+            [
+              "BIS-GLU-100",
+              48
+            ],
+            [
+              "DET-CLQ-1000",
+              24
+            ],
+            [
+              "NMK-DBH-40",
+              120
+            ],
+            [
+              "NMK-MIX-200",
+              24
+            ],
+            [
+              "STP-ATA-10000",
+              2
+            ],
+            [
+              "TEA-GRN-1000",
+              36
+            ]
+          ],
+          "observed_lines": [
+            [
+              "BIS-GLU-100",
+              48
+            ],
+            [
+              "DET-CLQ-1000",
+              24
+            ],
+            [
+              "NMK-DBH-40",
+              120
+            ],
+            [
+              "NMK-MIX-200",
+              24
+            ],
+            [
+              "STP-ATA-10000",
+              2
+            ],
+            [
+              "TEA-GRN-1000",
+              36
+            ]
+          ],
+          "seconds": 0.02242068800001107,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_146",
+          "category": "short_stock",
+          "expected_action": "clarify",
+          "observed_action": "clarify",
+          "expected_lines": [
+            [
+              "TEA-GRN-500",
+              24
+            ]
+          ],
+          "observed_lines": [
+            [
+              "TEA-GRN-500",
+              24
+            ]
+          ],
+          "seconds": 0.020578583000087747,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_147",
+          "category": "short_stock",
+          "expected_action": "clarify",
+          "observed_action": "clarify",
+          "expected_lines": [
+            [
+              "OIL-GNT-1000",
+              12
+            ]
+          ],
+          "observed_lines": [
+            [
+              "OIL-GNT-1000",
+              12
+            ]
+          ],
+          "seconds": 0.01955794600007721,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_149",
+          "category": "over_credit",
+          "expected_action": "owner_approval",
+          "observed_action": "owner_approval",
+          "expected_lines": [
+            [
+              "TEA-PRM-1000",
+              48
+            ]
+          ],
+          "observed_lines": [
+            [
+              "TEA-PRM-1000",
+              48
+            ]
+          ],
+          "seconds": 0.023963677999972788,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_151",
+          "category": "over_credit",
+          "expected_action": "owner_approval",
+          "observed_action": "owner_approval",
+          "expected_lines": [
+            [
+              "OIL-CTS-15000",
+              10
+            ],
+            [
+              "OIL-GNT-15000",
+              8
+            ]
+          ],
+          "observed_lines": [
+            [
+              "OIL-CTS-15000",
+              10
+            ],
+            [
+              "OIL-GNT-15000",
+              8
+            ]
+          ],
+          "seconds": 0.03541109600018899,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_152",
+          "category": "question",
+          "expected_action": "answer_question",
+          "observed_action": "answer_question",
+          "expected_lines": [],
+          "observed_lines": [],
+          "seconds": 0.010572545999821159,
+          "llm_calls": 0
+        },
+        {
+          "note_id": "vn_154",
+          "category": "short_stock",
+          "expected_action": "clarify",
+          "observed_action": "clarify",
+          "expected_lines": [
+            [
+              "BIS-CRO-400",
+              12
+            ],
+            [
+              "BIS-MAR-100",
+              144
+            ],
+            [
+              "DET-BAR-250",
+              72
+            ],
+            [
+              "OIL-CTS-15000",
+              1
+            ],
+            [
+              "SOP-ALO-125",
+              144
+            ],
+            [
+              "STP-PHA-500",
+              60
+            ],
+            [
+              "TEA-GRN-250",
+              24
+            ]
+          ],
+          "observed_lines": [
+            [
+              "BIS-CRO-400",
+              12
+            ],
+            [
+              "BIS-MAR-100",
+              144
+            ],
+            [
+              "DET-BAR-250",
+              72
+            ],
+            [
+              "OIL-CTS-15000",
+              1
+            ],
+            [
+              "SOP-ALO-125",
+              144
+            ],
+            [
+              "STP-PHA-500",
+              60
+            ],
+            [
+              "TEA-GRN-250",
+              24
+            ]
+          ],
+          "seconds": 0.02358325899990632,
+          "llm_calls": 0
+        }
+      ]
+    }
+  ],
+  "llm_usage": {
+    "calls": 2,
+    "cached": 76,
+    "prompt_tokens": 992,
+    "completion_tokens": 486,
+    "fallbacks": 0
+  }
+}

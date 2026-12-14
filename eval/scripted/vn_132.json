@@ -1,0 +1,26 @@
+{
+  "note_id": "vn_132",
+  "audio": "audio/vn_132.ogg",
+  "speaker": "unrecorded",
+  "language": "gu",
+  "noise": "quiet",
+  "category": "gujarati",
+  "split": "dev",
+  "retailer_id": "R-025",
+  "reference_transcript": "Khet Fresh besan ek kilo vadu, das packet ane basmati chokha ek kilo, das packet",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "STP-BSN-1000",
+        "qty": 10,
+        "unit": "unit"
+      },
+      {
+        "sku": "STP-BSM-1000",
+        "qty": 10,
+        "unit": "unit"
+      }
+    ]
+  }
+}

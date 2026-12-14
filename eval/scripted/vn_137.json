@@ -1,0 +1,26 @@
+{
+  "note_id": "vn_137",
+  "audio": "audio/vn_137.ogg",
+  "speaker": "unrecorded",
+  "language": "hi-en",
+  "noise": "quiet",
+  "category": "mixed_language",
+  "split": "dev",
+  "retailer_id": "R-013",
+  "reference_transcript": "Bhai urgent hai, 3 cases Safedi bar 250 gram aur 1 case Swarn groundnut oil 5 litre",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "DET-BAR-250",
+        "qty": 3,
+        "unit": "case"
+      },
+      {
+        "sku": "OIL-GNT-5000",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

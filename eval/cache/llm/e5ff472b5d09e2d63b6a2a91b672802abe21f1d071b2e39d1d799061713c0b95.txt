@@ -1,0 +1,1 @@
+{"intent":"question","lines":[],"question":"Is there any scheme on Safedi powder per kilo?","delivery_hint":null}

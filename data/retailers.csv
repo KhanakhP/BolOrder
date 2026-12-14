@@ -1,0 +1,31 @@
+retailer_id,shop_name,owner_name,telegram_user_id,area,language,price_tier,credit_limit,outstanding,usual_order_day
+R-001,Trivedi Kirana,Suresh Trivedi,,Pal,hi,A,100000,93200.0,Wed
+R-002,Gupta Mart,Bhavna Gupta,,Pal,gu,A,30000,28300.0,Mon
+R-003,Trivedi Provision Store,Kiran Trivedi,,Pal,hi,A,100000,95100.0,Fri
+R-004,Patel Super Store,Asha Patel,,Athwa,en,B,100000,91600.0,Thu
+R-005,Trivedi Kirana,Nilesh Trivedi,,Udhna,gu,A,75000,69700.0,Fri
+R-006,Joshi Provision Store,Rakesh Joshi,,Piplod,en,C,100000,29700.0,Mon
+R-007,Shah Provision Store,Hetal Shah,,Rander,gu,B,100000,25100.0,Mon
+R-008,Parikh Mart,Dinesh Parikh,,Vesu,gu,B,20000,9200.0,Fri
+R-009,Verma General Store,Mahesh Verma,,Piplod,hi,B,100000,47800.0,Sat
+R-010,Parikh Super Store,Bhavna Parikh,,Bhatar,gu,B,20000,700.0,Wed
+R-011,Chauhan Provision Store,Ramesh Chauhan,,Rander,en,B,75000,39900.0,Tue
+R-012,Trivedi Kirana,Bhavna Trivedi,,Katargam,hi,A,20000,5900.0,Thu
+R-013,Gupta Traders,Meena Gupta,,Pal,en,B,75000,3600.0,Tue
+R-014,Solanki Provision Store,Paresh Solanki,,Vesu,hi,B,75000,38900.0,Tue
+R-015,Desai Kirana,Pooja Desai,,Varachha,hi,B,20000,2100.0,Fri
+R-016,Desai Kirana,Paresh Desai,,Pal,en,B,50000,8500.0,Fri
+R-017,Trivedi Super Store,Vipul Trivedi,,Bhatar,hi,A,50000,28600.0,Thu
+R-018,Agarwal Traders,Meena Agarwal,,Adajan,gu,B,100000,23500.0,Sat
+R-019,Gupta Kirana,Rakesh Gupta,,Katargam,hi,A,20000,2300.0,Wed
+R-020,Trivedi Mart,Hetal Trivedi,,Pal,en,A,20000,1200.0,Wed
+R-021,Trivedi Kirana,Meena Trivedi,,Katargam,hi,B,20000,800.0,Wed
+R-022,Trivedi General Store,Sejal Trivedi,,Rander,gu,B,50000,14200.0,Thu
+R-023,Joshi Super Store,Dinesh Joshi,,Piplod,gu,B,20000,1700.0,Sat
+R-024,Desai Mart,Kalpesh Desai,,Katargam,hi,C,100000,1400.0,Mon
+R-025,Rathod Super Store,Mahesh Rathod,,Piplod,gu,C,100000,17900.0,Wed
+R-026,Agarwal Kirana,Asha Agarwal,,Pal,gu,C,30000,6400.0,Wed
+R-027,Parikh Kirana,Pooja Parikh,,Athwa,hi,A,30000,11000.0,Tue
+R-028,Bhatt General Store,Ramesh Bhatt,,Piplod,hi,B,75000,16000.0,Wed
+R-029,Mehta Traders,Kalpesh Mehta,,Vesu,gu,A,100000,57400.0,Tue
+R-030,Shah Provision Store,Jignesh Shah,,Rander,gu,C,30000,8500.0,Fri

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# private or generated data
+eval/audio/
+invoices/
+*.db
+models/
+checkpoints.db
+results/bench_snapshots/
+# eval/cache is committed: LLM replies and transcripts from the measured runs,
+# so benchmark reruns cost no tokens. Delete it to measure fresh.

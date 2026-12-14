@@ -1,0 +1,1 @@
+{"intent":"reorder","lines":[{"mention":"Crispo butter 200 gram","qty":1,"spoken_unit":"peti"}],"question":null,"delivery_hint":null}

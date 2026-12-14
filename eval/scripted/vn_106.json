@@ -1,0 +1,22 @@
+{
+  "note_id": "vn_106",
+  "audio": "audio/vn_106.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "clean_single",
+  "split": "test",
+  "retailer_id": "R-024",
+  "reference_transcript": "Tilak sunflower oil ek litre ki ek peti",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "OIL-SUN-1000",
+        "qty": 1,
+        "unit": "case",
+        "mention": "Tilak sunflower oil ek litre"
+      }
+    ]
+  }
+}

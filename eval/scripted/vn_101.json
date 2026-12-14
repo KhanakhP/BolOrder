@@ -1,0 +1,22 @@
+{
+  "note_id": "vn_101",
+  "audio": "audio/vn_101.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "clean_single",
+  "split": "dev",
+  "retailer_id": "R-024",
+  "reference_transcript": "Bhaiya teen peti Nimbus Marie sau gram wala bhej do",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "BIS-MAR-100",
+        "qty": 3,
+        "unit": "case",
+        "mention": "Nimbus Marie sau gram wala"
+      }
+    ]
+  }
+}

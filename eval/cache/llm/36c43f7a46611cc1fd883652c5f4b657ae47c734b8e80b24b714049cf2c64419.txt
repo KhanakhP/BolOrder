@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"Nimbus glucose 200 gram","qty":1,"spoken_unit":"peti"},{"mention":"Nimbus coconut 100 gram","qty":1,"spoken_unit":"peti"},{"mention":"Crispo jeera 200 gram","qty":1,"spoken_unit":"peti"}],"question":null,"delivery_hint":null}

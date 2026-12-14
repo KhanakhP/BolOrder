@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_140",
+  "audio": "audio/vn_140.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "correction",
+  "split": "dev",
+  "retailer_id": "R-009",
+  "reference_transcript": "Masala Mahal jeera powder 100 gram ek peti, aur garam masala 200 gram, arre nahi, garam masala rehne do, sirf jeera",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "SPC-JER-100",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

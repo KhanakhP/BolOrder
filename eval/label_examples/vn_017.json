@@ -1,0 +1,20 @@
+{
+  "note_id": "vn_017",
+  "audio": "audio/vn_017.ogg",
+  "speaker": "S04",
+  "language": "hi-en",
+  "noise": "shop",
+  "category": "confusable",
+  "split": "test",
+  "retailer_id": "R-014",
+  "reference_transcript": "Suraj chai do peti bhej dena",
+  "expected": {
+    "action": "clarify",
+    "clarify_reason": "ambiguous_sku",
+    "candidate_skus": [
+      "TEA-PRM-250",
+      "TEA-PRM-500"
+    ],
+    "lines": []
+  }
+}

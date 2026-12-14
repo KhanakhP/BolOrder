@@ -1,0 +1,23 @@
+{
+  "note_id": "vn_126",
+  "audio": "audio/vn_126.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "confusable",
+  "split": "dev",
+  "retailer_id": "R-009",
+  "reference_transcript": "Bhujia ek peti bhej do",
+  "expected": {
+    "action": "clarify",
+    "clarify_reason": "ambiguous_sku",
+    "candidate_skus": [
+      "NMK-BHJ-40",
+      "NMK-BHJ-200",
+      "NMK-BHJ-400",
+      "NMK-DBH-40",
+      "NMK-DBH-200",
+      "NMK-DBH-400"
+    ]
+  }
+}

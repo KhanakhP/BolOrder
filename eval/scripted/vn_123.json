@@ -1,0 +1,20 @@
+{
+  "note_id": "vn_123",
+  "audio": "audio/vn_123.ogg",
+  "speaker": "unrecorded",
+  "language": "en",
+  "noise": "quiet",
+  "category": "confusable",
+  "split": "dev",
+  "retailer_id": "R-013",
+  "reference_transcript": "2 cases Crispo marie",
+  "expected": {
+    "action": "clarify",
+    "clarify_reason": "ambiguous_sku",
+    "candidate_skus": [
+      "BIS-MRL-100",
+      "BIS-MRL-200",
+      "BIS-MRL-400"
+    ]
+  }
+}

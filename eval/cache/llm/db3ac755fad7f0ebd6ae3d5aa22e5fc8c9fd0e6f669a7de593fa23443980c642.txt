@@ -1,0 +1,1 @@
+{"sku":"NMK-BHJ-40","unsure":false,"reason":"The request is for bhujia costing Rs 10. Among candidates, two bhujia items match the price, but the message also mentions \"चटपटा वाले\", which points to the Chatpata brand, so NMK-BHJ-40 is the intended product."}

@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_129",
+  "audio": "audio/vn_129.ogg",
+  "speaker": "unrecorded",
+  "language": "gu",
+  "noise": "quiet",
+  "category": "gujarati",
+  "split": "dev",
+  "retailer_id": "R-025",
+  "reference_transcript": "Tilak kapasiya tel 15 litre na be dabba",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "OIL-CTS-15000",
+        "qty": 2,
+        "unit": "unit"
+      }
+    ]
+  }
+}

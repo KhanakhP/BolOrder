@@ -1,0 +1,1 @@
+{"sku":"STP-ATA-5000","unsure":false,"reason":"Mention specifies Khet Fresh Atta 5 kg, which matches candidate STP-ATA-5000."}

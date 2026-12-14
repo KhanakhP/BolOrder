@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"Nimbus Marie sau gram wala","qty":3,"spoken_unit":"peti"}],"question":null,"delivery_hint":null}

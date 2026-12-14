@@ -1,0 +1,21 @@
+{
+  "note_id": "vn_115",
+  "audio": "audio/vn_115.ogg",
+  "speaker": "unrecorded",
+  "language": "hi",
+  "noise": "quiet",
+  "category": "aliases",
+  "split": "dev",
+  "retailer_id": "R-009",
+  "reference_transcript": "Bhujia ke 10 wale packet, Chatpata wale, paanch ladi",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "NMK-BHJ-40",
+        "qty": 5,
+        "unit": "strip"
+      }
+    ]
+  }
+}

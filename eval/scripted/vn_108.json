@@ -1,0 +1,31 @@
+{
+  "note_id": "vn_108",
+  "audio": "audio/vn_108.ogg",
+  "speaker": "unrecorded",
+  "language": "en",
+  "noise": "quiet",
+  "category": "multi_item",
+  "split": "test",
+  "retailer_id": "R-013",
+  "reference_transcript": "Please send 1 case Safedi powder 1 kg, 2 cases Safedi bar 150 gram and 1 case Chamak powder 500 gram",
+  "expected": {
+    "action": "confirm",
+    "lines": [
+      {
+        "sku": "DET-PWD-1000",
+        "qty": 1,
+        "unit": "case"
+      },
+      {
+        "sku": "DET-BAR-150",
+        "qty": 2,
+        "unit": "case"
+      },
+      {
+        "sku": "DET-CPW-500",
+        "qty": 1,
+        "unit": "case"
+      }
+    ]
+  }
+}

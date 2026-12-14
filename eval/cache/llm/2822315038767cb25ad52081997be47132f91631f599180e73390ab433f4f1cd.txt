@@ -1,0 +1,1 @@
+{"intent":"order","lines":[{"mention":"देसी स्वाद भुजिया चार सौ ग्राम","qty":1,"spoken_unit":"पेटी"},{"mention":"चटपटा भुजिया चार सौ ग्राम","qty":1,"spoken_unit":"पेटी"}],"question":null,"delivery_hint":null}
